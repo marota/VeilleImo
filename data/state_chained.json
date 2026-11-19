@@ -1,6 +1,6 @@
 {
  "schema": "chained-properties-v2",
- "updated_at": "2026-11-16T16:18:23.182493",
+ "updated_at": "2026-11-19T16:02:39.585462",
  "properties": [
   {
    "canonical_id": "279178817",
@@ -26,11 +26,31 @@
    "surface": 100.0,
    "rooms": 5,
    "price": 950000,
-   "n_mandats": 2,
-   "agency": "",
+   "n_mandats": 3,
+   "agency": "Agence Principale Sèvres",
    "first_seen": "2025-09-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "263225955",
+   "aliases": [
+    "263225955"
+   ],
+   "fingerprint": "sevres|200|8",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "Au sein du quartier Brancas, adossée au parc de Saint-Cloud et à proximité des commodités urbaines (commerces, transport",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/263225955/#",
+   "surface": 200.0,
+   "rooms": 8,
+   "price": 1590000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-03-01",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -51,7 +71,7 @@
    "agency": "",
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -71,7 +91,7 @@
    "agency": "",
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -94,7 +114,7 @@
    "agency": "Agence Principale Sèvres",
    "first_seen": "2026-09-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -117,7 +137,7 @@
    "agency": "",
    "first_seen": "2026-06-07",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -138,7 +158,7 @@
    "agency": "",
    "first_seen": "2026-05-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -159,27 +179,7 @@
    "agency": "",
    "first_seen": "2026-09-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "263225955",
-   "aliases": [
-    "263225955"
-   ],
-   "fingerprint": "sevres|200|8",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Au sein du quartier Brancas, adossée au parc de Saint-Cloud et à proximité des commodités urbaines (commerces, transport",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/263225955/#",
-   "surface": 200.0,
-   "rooms": 8,
-   "price": 1590000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-03-01",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -207,7 +207,7 @@
    "agency": "",
    "first_seen": "2026-04-16",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -227,7 +227,7 @@
    "agency": "",
    "first_seen": "2026-09-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -249,7 +249,7 @@
    "agency": "",
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -272,7 +272,7 @@
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-07-18",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -296,7 +296,7 @@
    "agency": "",
    "first_seen": "2026-03-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -316,7 +316,7 @@
    "agency": "",
    "first_seen": "2026-05-02",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -336,7 +336,7 @@
    "agency": "",
    "first_seen": "2026-10-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -358,28 +358,7 @@
    "agency": "",
    "first_seen": "2026-01-10",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286077509",
-   "aliases": [
-    "286077509",
-    "agence_principale_sevres_61662791"
-   ],
-   "fingerprint": "sevres|235|7",
-   "commune": "sevres",
-   "quartier": "Beau Site-Pommerets-Binelles, Sèvres",
-   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE SÈVRES Située sur la Rive Gauche, cette maison d'architecte séduit par ses beaux volumes, ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47091/286077509/#",
-   "surface": 235.0,
-   "rooms": 7,
-   "price": 1590000,
-   "n_mandats": 2,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-11-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -399,7 +378,7 @@
    "agency": "",
    "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -420,7 +399,7 @@
    "agency": "",
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -456,7 +435,7 @@
    "agency": "",
    "first_seen": "2026-03-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -476,7 +455,7 @@
    "agency": "",
    "first_seen": "2026-01-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -499,7 +478,7 @@
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-08-01",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -520,7 +499,7 @@
    "agency": "Agence Principale Sèvres",
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -549,42 +528,68 @@
    "agency": "",
    "first_seen": "2026-01-22",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "286268517",
+   "canonical_id": "281550089",
    "aliases": [
-    "276506075",
-    "276992561",
-    "277415693",
-    "277923127",
-    "278469257",
-    "279299885",
-    "279627613",
-    "280238089",
-    "280803795",
-    "281461035",
-    "282146547",
-    "282862959",
-    "283636901",
-    "284443061",
-    "285361703",
-    "286268517"
+    "281550089",
+    "281619759"
    ],
-   "fingerprint": "saint-cloud|360|7",
+   "fingerprint": "saint-cloud|317|8",
    "commune": "saint-cloud",
    "quartier": "Centre, Saint-Cloud",
-   "title": "MONTRETOUT Square's International vous propose une maison de maître de 300m2 implantée sur une parcelle de 1100m2, avec ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/286268517/#",
-   "surface": 360.0,
-   "rooms": 7,
-   "price": 2590000,
+   "title": "En Exclusivité - À l'abri des regards, au coeur d'un environnement résidentiel recherché de Saint-Cloud, ce loft familia",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/281550089/#",
+   "surface": 317.0,
+   "rooms": 8,
+   "price": 1795000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-08-05",
+   "first_seen": "2026-10-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278781575",
+   "aliases": [
+    "278781575"
+   ],
+   "fingerprint": "saint-cloud|258|10",
+   "commune": "saint-cloud",
+   "quartier": "Centre, Saint-Cloud",
+   "title": "Située dans une allée privée et sécurisée d'un des quartiers les plus prisé de Saint-Cloud, à proximité des commerces et",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/278781575/#",
+   "surface": 258.0,
+   "rooms": 10,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "258275613",
+   "aliases": [
+    "258275613"
+   ],
+   "fingerprint": "ville-d'avray|285|8",
+   "commune": "ville-d'avray",
+   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
+   "title": "Cette superbe demeure de 1860, édifiée sur une belle parcelle de 1060 m², idéalement orientée au sud, a été rénovée réce",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/258275613/#",
+   "surface": 285.0,
+   "rooms": 8,
+   "price": 2500000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-03",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -605,27 +610,7 @@
    "agency": "",
    "first_seen": "2026-10-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "277700419",
-   "aliases": [
-    "277700419"
-   ],
-   "fingerprint": "ville-d'avray|356|14",
-   "commune": "ville-d'avray",
-   "quartier": "Centre-La Prairie, Ville-d'Avray",
-   "title": "À proximité immédiate de Saint-Cloud et de Sèvres, Engel & Völkers vous présente cette propriété de 908 m² offre une con",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47123/277700419/#",
-   "surface": 356.22,
-   "rooms": 14,
-   "price": 2390000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -648,27 +633,7 @@
    "agency": "",
    "first_seen": "2026-06-18",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "258275613",
-   "aliases": [
-    "258275613"
-   ],
-   "fingerprint": "ville-d'avray|285|8",
-   "commune": "ville-d'avray",
-   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
-   "title": "Cette superbe demeure de 1860, édifiée sur une belle parcelle de 1060 m², idéalement orientée au sud, a été rénovée réce",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/258275613/#",
-   "surface": 285.0,
-   "rooms": 8,
-   "price": 2500000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-03",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -688,7 +653,27 @@
    "agency": "",
    "first_seen": "2026-11-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "277700419",
+   "aliases": [
+    "277700419"
+   ],
+   "fingerprint": "ville-d'avray|356|14",
+   "commune": "ville-d'avray",
+   "quartier": "Centre-La Prairie, Ville-d'Avray",
+   "title": "À proximité immédiate de Saint-Cloud et de Sèvres, Engel & Völkers vous présente cette propriété de 908 m² offre une con",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47123/277700419/#",
+   "surface": 356.22,
+   "rooms": 14,
+   "price": 2390000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -709,7 +694,7 @@
    "agency": "",
    "first_seen": "2026-10-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -731,7 +716,7 @@
    "agency": "",
    "first_seen": "2026-06-08",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -751,7 +736,7 @@
    "agency": "",
    "first_seen": "2026-07-31",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -771,7 +756,7 @@
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -792,7 +777,27 @@
    "agency": "",
    "first_seen": "2026-06-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "264958461",
+   "aliases": [
+    "264958461"
+   ],
+   "fingerprint": "chaville|300|7",
+   "commune": "chaville",
+   "quartier": "Les Petits Bois, Chaville",
+   "title": "LB COLLECTION IMMOBILIER vous invite à découvrir une belle demeure familiale des années 1930, située dans un quartier ré",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/264958461/#",
+   "surface": 300.0,
+   "rooms": 7,
+   "price": 1300000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-29",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -815,27 +820,7 @@
    "agency": "",
    "first_seen": "2026-05-20",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "264958461",
-   "aliases": [
-    "264958461"
-   ],
-   "fingerprint": "chaville|300|7",
-   "commune": "chaville",
-   "quartier": "Les Petits Bois, Chaville",
-   "title": "LB COLLECTION IMMOBILIER vous propose de découvrir cette élégante propriété familiale des années 1930, nichée dans un en",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/264958461/#",
-   "surface": 300.0,
-   "rooms": 7,
-   "price": 1300000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-29",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -868,7 +853,7 @@
    "agency": "",
    "first_seen": "2026-07-20",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -888,7 +873,7 @@
    "agency": "",
    "first_seen": "2025-11-24",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -908,7 +893,34 @@
    "agency": "",
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281008951",
+   "aliases": [
+    "250870801",
+    "273272755",
+    "278747397",
+    "280830389",
+    "281008951",
+    "281980119",
+    "282490129",
+    "286637975"
+   ],
+   "fingerprint": "marnes-la-coquette|140|5",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Marne-la-Coquette, au coeur du très recherché Square Pasteur, ravissante maison du XIX siècle de 140 m2 pleine de charme",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/281008951/#",
+   "surface": 140.0,
+   "rooms": 5,
+   "price": 995000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -928,7 +940,27 @@
    "agency": "",
    "first_seen": "2026-09-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284534031",
+   "aliases": [
+    "284534031"
+   ],
+   "fingerprint": "marnes-la-coquette|330|11",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Sur les hauteurs du bourg de Marnes-la-Coquette, au calme et à l'abri des regards, propriété de 380 m² édifiée sur une p",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/284534031/#",
+   "surface": 330.0,
+   "rooms": 11,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -948,33 +980,7 @@
    "agency": "",
    "first_seen": "2026-10-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281008951",
-   "aliases": [
-    "250870801",
-    "273272755",
-    "278747397",
-    "280830389",
-    "281008951",
-    "281980119",
-    "282490129"
-   ],
-   "fingerprint": "marnes-la-coquette|140|5",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Marne-la-Coquette, au coeur du très recherché Square Pasteur, ravissante maison du XIX siècle de 140 m2 pleine de charme",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/281008951/#",
-   "surface": 140.0,
-   "rooms": 5,
-   "price": 995000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -994,7 +1000,7 @@
    "agency": "",
    "first_seen": "2026-09-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1015,27 +1021,7 @@
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279425193",
-   "aliases": [
-    "279425193"
-   ],
-   "fingerprint": "marnes-la-coquette|345|10",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Au cœur du bourg historique de Marnes-la-Coquette, cette charmante maison de ville de 340 m², édifiée à la fin du 18e si",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279425193/#",
-   "surface": 345.0,
-   "rooms": 10,
-   "price": 1650000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1055,27 +1041,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284534031",
-   "aliases": [
-    "284534031"
-   ],
-   "fingerprint": "marnes-la-coquette|330|11",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Sur les hauteurs du bourg de Marnes-la-Coquette, au calme et à l'abri des regards, propriété de 380 m² édifiée sur une p",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/284534031/#",
-   "surface": 330.0,
-   "rooms": 11,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1095,7 +1061,7 @@
    "agency": "",
    "first_seen": "2026-09-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1115,7 +1081,7 @@
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1131,12 +1097,12 @@
    "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/265861055/#",
    "surface": 160.0,
    "rooms": 6,
-   "price": 995000,
+   "price": 965000,
    "n_mandats": 1,
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1156,7 +1122,7 @@
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1190,7 +1156,47 @@
    "agency": "",
    "first_seen": "2026-07-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285823857",
+   "aliases": [
+    "285823857"
+   ],
+   "fingerprint": "viroflay|176|8",
+   "commune": "viroflay",
+   "quartier": "Les Aulnettes, Viroflay",
+   "title": "À seulement quelques minutes à pied de la gare Viroflay Rive Droite, du tramway, des commerces du centre-ville et de la ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/285823857/#",
+   "surface": 176.41,
+   "rooms": 8,
+   "price": 1399000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278950681",
+   "aliases": [
+    "278950681"
+   ],
+   "fingerprint": "meudon|250|10",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "Maison familiale lumineuse avec jardin, piscine et dépendance Cette maison familiale bénéficie de volumes généreux, d'un",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/278950681/#",
+   "surface": 250.0,
+   "rooms": 10,
+   "price": 1850000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1212,7 +1218,27 @@
    "agency": "",
    "first_seen": "2026-08-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284495433",
+   "aliases": [
+    "284495433"
+   ],
+   "fingerprint": "meudon|231|8",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Remarquablement bien située au sein du quartier Bellevue Observatoire, maison de ville ancienne, réagencée dans les anné",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/284495433/#",
+   "surface": 231.0,
+   "rooms": 8,
+   "price": 1490000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1236,7 +1262,7 @@
    "agency": "",
    "first_seen": "2025-10-18",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1257,7 +1283,7 @@
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1278,7 +1304,27 @@
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-10-31",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "273240791",
+   "aliases": [
+    "273240791"
+   ],
+   "fingerprint": "meudon|300|15",
+   "commune": "meudon",
+   "quartier": "Bas Meudon, Meudon",
+   "title": "Keller Williams Rive Gauche vous propose en exclusivité cette magnifique meulière familiale datant de 1880, complètement",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47017/273240791/#",
+   "surface": 300.0,
+   "rooms": 15,
+   "price": 1900000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1298,7 +1344,7 @@
    "agency": "",
    "first_seen": "2026-11-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1318,7 +1364,7 @@
    "agency": "",
    "first_seen": "2026-08-31",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1338,7 +1384,7 @@
    "agency": "",
    "first_seen": "2026-04-29",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1358,7 +1404,7 @@
    "agency": "",
    "first_seen": "2026-04-29",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1378,27 +1424,31 @@
    "agency": "",
    "first_seen": "2026-05-15",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "278950681",
+   "canonical_id": "286518549",
    "aliases": [
-    "278950681"
+    "282049515",
+    "282919521",
+    "284769657",
+    "285584881",
+    "286518549"
    ],
-   "fingerprint": "meudon|250|10",
+   "fingerprint": "meudon|183|7",
    "commune": "meudon",
    "quartier": "Val Fleury, Meudon",
-   "title": "Maison familiale lumineuse avec jardin, piscine et dépendance Cette maison familiale bénéficie de volumes généreux, d'un",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/278950681/#",
-   "surface": 250.0,
-   "rooms": 10,
-   "price": 1850000,
+   "title": "MEUDON VAL FLEURY - Au cœur du quartier prisé de Meudon Val Fleury, STONEO vous propose en exclusivité cette charmante m",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/286518549/#",
+   "surface": 183.0,
+   "rooms": 7,
+   "price": 1245600,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-09-13",
+   "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1419,7 +1469,7 @@
    "agency": "",
    "first_seen": "2026-09-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1439,7 +1489,7 @@
    "agency": "",
    "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1459,7 +1509,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1480,7 +1530,7 @@
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-10-31",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1503,69 +1553,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283170067",
-   "aliases": [
-    "283170067"
-   ],
-   "fingerprint": "meudon|140|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "VAL FLEURY À seulement 2 minutes à pied de la gare RER C et du parc Paumier, découvrez cette agréable maison familiale d",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/283170067/#",
-   "surface": 140.0,
-   "rooms": 6,
-   "price": 1200000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283027353",
-   "aliases": [
-    "283027353",
-    "aetm_61639328"
-   ],
-   "fingerprint": "meudon|210|7",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Entre la place Stalingrad et le potager du Dauphin. Au calme, dans un quartier très recherché pour sa proximité avec les",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/283027353/#",
-   "surface": 210.0,
-   "rooms": 7,
-   "price": 1300000,
-   "n_mandats": 2,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "282932031",
-   "aliases": [
-    "282932031",
-    "aetm_61604873"
-   ],
-   "fingerprint": "meudon|240|7",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "EXCLUSIVITE - Cette maison début du XX siècle, d'environ 230 m², séduit d'abord par son architecture et ses détails deve",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/282932031/#",
-   "surface": 240.0,
-   "rooms": 7,
-   "price": 1875000,
-   "n_mandats": 2,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1585,7 +1573,27 @@
    "agency": "",
    "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "265788053",
+   "aliases": [
+    "265788053"
+   ],
+   "fingerprint": "chaville|150|8",
+   "commune": "chaville",
+   "quartier": "Louvois-Anatole France, Chaville",
+   "title": "Domaine privé du Parc Fourchon — Élégante demeure début XX? rénovée Nichée au cœur du prestigieux domaine privé du Parc ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/265788053/",
+   "surface": 150.0,
+   "rooms": 8,
+   "price": 1180000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-03-31",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1606,27 +1614,7 @@
    "agency": "",
    "first_seen": "2026-09-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "265788053",
-   "aliases": [
-    "265788053"
-   ],
-   "fingerprint": "chaville|150|8",
-   "commune": "chaville",
-   "quartier": "Louvois-Anatole France, Chaville",
-   "title": "Domaine privé du Parc Fourchon — Élégante demeure début XX? rénovée Nichée au cœur du prestigieux domaine privé du Parc ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/265788053/",
-   "surface": 150.0,
-   "rooms": 8,
-   "price": 1180000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-03-31",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1646,33 +1634,7 @@
    "agency": "",
    "first_seen": "2026-11-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284403487",
-   "aliases": [
-    "279974783",
-    "282522251",
-    "284403487",
-    "aetm_61640054",
-    "aetm_61696896",
-    "sl_26B5YW43LZ6B",
-    "sl_26LLRXWVXEPE"
-   ],
-   "fingerprint": "chaville|130|5",
-   "commune": "chaville",
-   "quartier": "Père Komitas, Chaville",
-   "title": "Au coeur de toutes les commodités, cette belle maison d'architecte de 130m² habitables (surface utile 142m²) avec terras",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/284403487/",
-   "surface": 130.0,
-   "rooms": 5,
-   "price": 899000,
-   "n_mandats": 3,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-09-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1696,12 +1658,12 @@
    "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/281645275/",
    "surface": 146.0,
    "rooms": 6,
-   "price": 985000,
+   "price": 995000,
    "n_mandats": 4,
    "agency": "",
    "first_seen": "2026-05-23",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1727,17 +1689,23 @@
    "surface": 163.0,
    "rooms": 7,
    "price": 849000,
-   "n_mandats": 4,
+   "n_mandats": 3,
    "agency": "",
    "first_seen": "2026-07-19",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
    "canonical_id": "279974783",
    "aliases": [
-    "279974783"
+    "279974783",
+    "282522251",
+    "284403487",
+    "aetm_61640054",
+    "aetm_61696896",
+    "sl_26B5YW43LZ6B",
+    "sl_26LLRXWVXEPE"
    ],
    "fingerprint": "chaville|142|5",
    "commune": "chaville",
@@ -1749,9 +1717,9 @@
    "price": 899000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-11-16",
+   "first_seen": "2026-09-19",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1773,7 +1741,7 @@
    "agency": "",
    "first_seen": "2026-07-22",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1794,7 +1762,28 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "272296747",
+   "aliases": [
+    "272296747",
+    "sl_26UT18NS4P98"
+   ],
+   "fingerprint": "chaville|158|6",
+   "commune": "chaville",
+   "quartier": "Pavé des Gardes, Chaville",
+   "title": "EN EXCLUSIVITE -CHAVILLE Proche du Centre et des gares RG/RD -RER C Au calme d'une petite impasse pavillonnaire, à proxi",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46920/272296747/",
+   "surface": 157.92,
+   "rooms": 6,
+   "price": 990000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-14",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1814,7 +1803,7 @@
    "agency": "",
    "first_seen": "2026-11-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1836,7 +1825,7 @@
    "agency": "",
    "first_seen": "2026-09-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1848,9 +1837,9 @@
    ],
    "fingerprint": "viroflay|135|5",
    "commune": "viroflay",
-   "quartier": "La Ville Au Bois, Viroflay",
+   "quartier": "Le Haras, Viroflay",
    "title": "Cette charmante maison meulière de 125m² au sol est située dans une rue calme, à proximité immédiate du centre-ville, de",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45798/281345295/",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45800/281345295/",
    "surface": 135.0,
    "rooms": 5,
    "price": 1029600,
@@ -1858,30 +1847,28 @@
    "agency": "",
    "first_seen": "2026-09-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "280491077",
+   "canonical_id": "269145095",
    "aliases": [
-    "280491077",
-    "sl_26HP3F7SQ188",
-    "sl_26NTDNMRU9I6",
-    "sl_26X9H61THFRP"
+    "269145095",
+    "286589933"
    ],
-   "fingerprint": "viroflay|139|6",
+   "fingerprint": "viroflay|213|6",
    "commune": "viroflay",
-   "quartier": "La Ville Au Bois, Viroflay",
-   "title": "COTEAU RIVE DROITE Proche Centre-ville Par son emplacement stratégique, à pied de toutes commodités, écoles et transport",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45798/280491077/",
-   "surface": 139.0,
+   "quartier": "Le Haras, Viroflay",
+   "title": "La Bastide Immobilière vous propose à la vente cette maison contemporaine de 2020, située au calme d'une rue résidentiel",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45800/269145095/",
+   "surface": 213.0,
    "rooms": 6,
-   "price": 1029600,
-   "n_mandats": 1,
+   "price": 1250000,
+   "n_mandats": 2,
    "agency": "",
-   "first_seen": "2026-09-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "first_seen": "2026-05-09",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1905,27 +1892,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "269145095",
-   "aliases": [
-    "269145095"
-   ],
-   "fingerprint": "viroflay|213|6",
-   "commune": "viroflay",
-   "quartier": "Le Haras, Viroflay",
-   "title": "La Bastide Immobilière vous propose à la vente cette maison contemporaine de 2020, située au calme d'une rue résidentiel",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45800/269145095/",
-   "surface": 213.0,
-   "rooms": 6,
-   "price": 1250000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-05-09",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1946,7 +1913,7 @@
    "agency": "",
    "first_seen": "2026-10-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1966,7 +1933,7 @@
    "agency": "",
    "first_seen": "2026-10-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -1988,7 +1955,7 @@
    "agency": "",
    "first_seen": "2026-01-06",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2009,27 +1976,27 @@
    "agency": "",
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "285823857",
+   "canonical_id": "286032895",
    "aliases": [
-    "285823857"
+    "286032895"
    ],
-   "fingerprint": "viroflay|176|8",
+   "fingerprint": "viroflay|213|8",
    "commune": "viroflay",
-   "quartier": "Les Aulnettes, Viroflay",
-   "title": "À seulement quelques minutes à pied de la gare Viroflay Rive Droite, du tramway, des commerces du centre-ville et de la ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/285823857/",
-   "surface": 176.41,
+   "quartier": "Viroflay",
+   "title": "Découvrez cette maison individuelle conçue pour le bien-être au quotidien ! ESSA IMMOBILIER L'AGENCE DE VIROFLAY vous pr",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-34158/286032895/",
+   "surface": 212.92,
    "rooms": 8,
-   "price": 1399000,
+   "price": 1250000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-11-13",
+   "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2053,7 +2020,7 @@
    "agency": "",
    "first_seen": "2026-09-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2073,7 +2040,31 @@
    "agency": "",
    "first_seen": "2026-01-12",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281802343",
+   "aliases": [
+    "281110027",
+    "281802343",
+    "282794359",
+    "sl_26A65EC8NXX8",
+    "sl_26AH5YFVWEXP"
+   ],
+   "fingerprint": "viroflay|127|6",
+   "commune": "viroflay",
+   "quartier": "Rive Gauche, Viroflay",
+   "title": "Maison familiale de 127 m² habitables (162 m² au sol) sur trois niveaux, au cœur de Viroflay. Ancienne grange en pierre ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281802343/",
+   "surface": 127.0,
+   "rooms": 6,
+   "price": 1196000,
+   "n_mandats": 3,
+   "agency": "",
+   "first_seen": "2026-10-01",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2102,106 +2093,7 @@
    "agency": "",
    "first_seen": "2026-06-18",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281752041",
-   "aliases": [
-    "278926243",
-    "279598909",
-    "280375321",
-    "281500245",
-    "281752041"
-   ],
-   "fingerprint": "viroflay|191|8",
-   "commune": "viroflay",
-   "quartier": "Rive Gauche, Viroflay",
-   "title": "Au cœur du quartier du Louvre, l'un des secteurs historiques de Viroflay organisé autour de ses rues en étoile et de la ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281752041/",
-   "surface": 191.0,
-   "rooms": 8,
-   "price": 1050000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281802343",
-   "aliases": [
-    "281110027",
-    "281802343",
-    "282794359",
-    "sl_26A65EC8NXX8",
-    "sl_26AH5YFVWEXP"
-   ],
-   "fingerprint": "viroflay|127|6",
-   "commune": "viroflay",
-   "quartier": "Rive Gauche, Viroflay",
-   "title": "Maison familiale de 127 m² habitables (162 m² au sol) sur trois niveaux, au cœur de Viroflay. Ancienne grange en pierre ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281802343/",
-   "surface": 127.0,
-   "rooms": 6,
-   "price": 1196000,
-   "n_mandats": 3,
-   "agency": "",
-   "first_seen": "2026-10-01",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286032895",
-   "aliases": [
-    "286032895"
-   ],
-   "fingerprint": "viroflay|186|8",
-   "commune": "viroflay",
-   "quartier": "Les Arcades, Viroflay",
-   "title": "Découvrez cette maison individuelle conçue pour le bien-être au quotidien ! ESSA IMMOBILIER L'AGENCE DE VIROFLAY vous pr",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45799/286032895/",
-   "surface": 186.5,
-   "rooms": 8,
-   "price": 1250000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279965545",
-   "aliases": [
-    "262237097",
-    "270136255",
-    "273404183",
-    "279965545",
-    "sl_263WGPV8FVQN",
-    "sl_26AVWJNGWBNU",
-    "sl_26FIB5T6BQHQ",
-    "sl_26J1JBXETI39",
-    "sl_26J8JQ4VY8KK",
-    "sl_26KBJCLEHNSP",
-    "sl_26L1HU26R2PH",
-    "sl_26W8EIJ8U5MD"
-   ],
-   "fingerprint": "viroflay|140|7",
-   "commune": "viroflay",
-   "quartier": "Les Arcades, Viroflay",
-   "title": "Agréable maison familiale au coeur d'un quartier prisé entre gare et centre ville. Elle offre un double séjour avec une ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45799/279965545/",
-   "surface": 140.0,
-   "rooms": 7,
-   "price": 945000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-05-20",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2222,45 +2114,56 @@
    "agency": "",
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "286313283",
+   "canonical_id": "279965545",
    "aliases": [
-    "283810885",
-    "284772757",
-    "285191025",
-    "285553609",
-    "286313283",
-    "286330097"
+    "262237097",
+    "270136255",
+    "273404183",
+    "279965545",
+    "280491077",
+    "sl_263WGPV8FVQN",
+    "sl_26AVWJNGWBNU",
+    "sl_26FIB5T6BQHQ",
+    "sl_26HP3F7SQ188",
+    "sl_26J1JBXETI39",
+    "sl_26J8JQ4VY8KK",
+    "sl_26KBJCLEHNSP",
+    "sl_26L1HU26R2PH",
+    "sl_26NTDNMRU9I6",
+    "sl_26W8EIJ8U5MD",
+    "sl_26X9H61THFRP"
    ],
-   "fingerprint": "versailles|149|5",
-   "commune": "versailles",
-   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
-   "title": "Située au 7 rue de la Ceinture à Versailles, cette maison T5 d'une surface de 149 m² est de nouveau disponible à l'achat",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/286313283/",
-   "surface": 149.0,
-   "rooms": 5,
-   "price": 1540000,
-   "n_mandats": 2,
+   "fingerprint": "viroflay|140|7",
+   "commune": "viroflay",
+   "quartier": "Les Arcades, Viroflay",
+   "title": "Agréable maison familiale au coeur d'un quartier prisé entre gare et centre ville. Elle offre un double séjour avec une ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45799/279965545/",
+   "surface": 140.0,
+   "rooms": 7,
+   "price": 945000,
+   "n_mandats": 5,
    "agency": "",
-   "first_seen": "2026-10-28",
+   "first_seen": "2026-05-20",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "286281935",
+   "canonical_id": "286807779",
    "aliases": [
     "285086409",
-    "286281935"
+    "286281935",
+    "286807779"
    ],
    "fingerprint": "versailles|144|5",
    "commune": "versailles",
    "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
    "title": "À Versailles, cette maison T5 de 144,3 m² affiche un DPE A. Ce bien est de retour à la vente. Le lot comprend un extérie",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/286281935/",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/286807779/",
    "surface": 144.0,
    "rooms": 5,
    "price": 1470000,
@@ -2268,7 +2171,33 @@
    "agency": "",
    "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286807065",
+   "aliases": [
+    "283810885",
+    "284772757",
+    "285191025",
+    "285553609",
+    "286313283",
+    "286330097",
+    "286807065"
+   ],
+   "fingerprint": "versailles|149|5",
+   "commune": "versailles",
+   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
+   "title": "À Versailles, cette maison T5 de 149 m² affiche un DPE A. Ce bien est de retour à la vente. Le lot comprend un extérieur",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/286807065/",
+   "surface": 149.0,
+   "rooms": 5,
+   "price": 1540000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2292,7 +2221,7 @@
    "agency": "",
    "first_seen": "2026-07-03",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2312,48 +2241,48 @@
    "agency": "",
    "first_seen": "2026-10-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "279565811",
+   "canonical_id": "282782901",
    "aliases": [
-    "271096525",
-    "279565811"
+    "282782901"
    ],
-   "fingerprint": "versailles|183|8",
+   "fingerprint": "versailles|228|9",
    "commune": "versailles",
-   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
-   "title": "Maison meulière de caractère – 6 chambres – Garage et jardin Idéalement située à deux pas du prestigieux lycée privé Sai",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/279565811/",
-   "surface": 183.0,
-   "rooms": 8,
-   "price": 1025000,
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Dans le quartier résidentiel de Porchefontaine, cette maison en partie en meulière offre 147 m² habitables, 82 m² de sur",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282782901/",
+   "surface": 228.0,
+   "rooms": 9,
+   "price": 1290000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-08-05",
+   "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "283985557",
+   "canonical_id": "282426729",
    "aliases": [
-    "283985557"
+    "273280367",
+    "282426729"
    ],
-   "fingerprint": "sevres|200|6",
-   "commune": "sevres",
-   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
-   "title": "1 / 9 E 1 090 000 € Maison à vendre 6 pièces · 4 chambres · 200 m² · 642 m² de terrain Ernest Renan-Chataigneraie, Sèvre",
-   "url": "https://www.bellesdemeures.com/283985557/detail.htm",
-   "surface": 200.0,
-   "rooms": 6,
-   "price": 1090000,
+   "fingerprint": "versailles|151|5",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Située dans le quartier très recherché de Porchefontaine à Versailles, cette agréable maison baignée de lumière développ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282426729/",
+   "surface": 151.0,
+   "rooms": 5,
+   "price": 1210000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-10-31",
+   "first_seen": "2026-08-22",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2373,7 +2302,28 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26IN3AT6LMVU",
+   "aliases": [
+    "sl_264Q4CKDLE6I",
+    "sl_26IN3AT6LMVU"
+   ],
+   "fingerprint": "sevres|131|11",
+   "commune": "sevres",
+   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
+   "title": "1 / 16 E 795 000 € Maison à vendre 11 pièces · 7 chambres · 131,1 m² · 393 m² de terrain Ernest Renan-Chataigneraie, Sèv",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/sevres-92310/26IN3AT6LMVU",
+   "surface": 131.1,
+   "rooms": 11,
+   "price": 795000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2393,7 +2343,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2415,7 +2365,7 @@
    "agency": "",
    "first_seen": "2026-09-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2442,7 +2392,7 @@
    "agency": "",
    "first_seen": "2026-07-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2465,7 +2415,7 @@
    "agency": "",
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2485,7 +2435,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2508,7 +2458,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2533,7 +2483,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2565,28 +2515,7 @@
    "agency": "",
    "first_seen": "2026-05-24",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26IN3AT6LMVU",
-   "aliases": [
-    "sl_264Q4CKDLE6I",
-    "sl_26IN3AT6LMVU"
-   ],
-   "fingerprint": "sevres|131|11",
-   "commune": "sevres",
-   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
-   "title": "1 / 16 E 795 000 € Maison à vendre 11 pièces · 7 chambres · 131,1 m² · 393 m² de terrain Ernest Renan-Chataigneraie, Sèv",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/sevres-92310/26IN3AT6LMVU",
-   "surface": 131.1,
-   "rooms": 11,
-   "price": 795000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2608,7 +2537,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2628,7 +2557,7 @@
    "agency": "",
    "first_seen": "2026-08-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2648,7 +2577,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2668,7 +2597,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2689,7 +2618,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2711,7 +2640,7 @@
    "agency": "",
    "first_seen": "2026-09-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2732,7 +2661,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2753,7 +2682,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2775,7 +2704,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2795,7 +2724,7 @@
    "agency": "",
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2816,74 +2745,28 @@
    "agency": "",
    "first_seen": "2026-10-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "sl_26FCX31JY9VT",
+   "canonical_id": "272306215",
    "aliases": [
-    "274118941",
-    "sl_25R7ZQXBKB6P",
-    "sl_26EIIMFSY7I1",
-    "sl_26FCX31JY9VT",
-    "sl_26JWLS5AXRRM",
-    "sl_26MX4GCCKMFI"
+    "272306215",
+    "281086285"
    ],
-   "fingerprint": "meudon|140|5",
+   "fingerprint": "meudon|242|8",
    "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 23 D 949 000 € Maison à vendre 5 pièces · 3 chambres · 140 m² · 92 m² de terrain Val Fleury, Meudon (92190) Version:",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26FCX31JY9VT",
-   "surface": 140.0,
-   "rooms": 5,
-   "price": 949000,
-   "n_mandats": 2,
+   "quartier": "Le Centre, Meudon",
+   "title": "1 / 21 F 1 150 000 € Maison à vendre 8 pièces · 5 chambres · 242 m² Le Centre, Meudon (92190) Version: 1.2.0 Nichée dans",
+   "url": "https://www.bellesdemeures.com/272306215/detail.htm",
+   "surface": 242.0,
+   "rooms": 8,
+   "price": 1150000,
+   "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-07-05",
+   "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26IRV3DU3XJR",
-   "aliases": [
-    "sl_26IRV3DU3XJR",
-    "sl_26LH68WCY8GK"
-   ],
-   "fingerprint": "meudon|93|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 14 C 1 080 000 € Maison à vendre • Première occupation 6 pièces · 4 chambres · 92,8 m² · 305 m² de terrain Val Fleur",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26IRV3DU3XJR",
-   "surface": 92.8,
-   "rooms": 6,
-   "price": 1080000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_267BSL7QFKSR",
-   "aliases": [
-    "sl_267BSL7QFKSR",
-    "sl_26HNPZW5J9MV"
-   ],
-   "fingerprint": "meudon|200|7",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 16 1 049 000 € Maison à vendre 7 pièces · 5 chambres · 200 m² · 266 m² de terrain Val Fleury, Meudon (92190) Version",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/267BSL7QFKSR",
-   "surface": 200.0,
-   "rooms": 7,
-   "price": 1140000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-09-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2906,7 +2789,7 @@
    "agency": "",
    "first_seen": "2026-03-18",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -2927,234 +2810,30 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "sl_26EDUJTRW59M",
+   "canonical_id": "sl_26812WL2CHXU",
    "aliases": [
-    "sl_26EDUJTRW59M",
-    "sl_26I6K4D6QCHL"
+    "sl_26812WL2CHXU",
+    "sl_269SISJT1LB8",
+    "sl_26J7HXIUBR11",
+    "sl_26NBS5EDM4NH"
    ],
    "fingerprint": "meudon|106|4",
    "commune": "meudon",
    "quartier": "Val Fleury, Meudon",
-   "title": "1 / 8 Nouveau B 840 000 € Maison à vendre 4 pièces · 2 chambres · 105,8 m² Val Fleury, Meudon (92190) Version: 1.2.0 MEU",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26EDUJTRW59M",
+   "title": "1 / 8 Nouveau B 795 000 € Maison à vendre 4 pièces · 2 chambres · 105,8 m² Val Fleury, Meudon (92190) Version: 1.2.0 MEU",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26812WL2CHXU",
    "surface": 105.8,
    "rooms": 4,
-   "price": 870000,
-   "n_mandats": 2,
+   "price": 795000,
+   "n_mandats": 4,
    "agency": "",
-   "first_seen": "2026-10-31",
+   "first_seen": "2026-11-19",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "272306215",
-   "aliases": [
-    "272306215",
-    "281086285"
-   ],
-   "fingerprint": "meudon|242|8",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "1 / 21 F 1 150 000 € Maison à vendre 8 pièces · 5 chambres · 242 m² Le Centre, Meudon (92190) Version: 1.2.0 Nichée dans",
-   "url": "https://www.bellesdemeures.com/272306215/detail.htm",
-   "surface": 242.0,
-   "rooms": 8,
-   "price": 1150000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "271761089",
-   "aliases": [
-    "268754763",
-    "271761089",
-    "sl_269T6X7ERHNI"
-   ],
-   "fingerprint": "meudon|151|6",
-   "commune": "meudon",
-   "quartier": "Bellevue, Meudon",
-   "title": "1 / 13 E 1 075 000 € Maison à vendre 6 pièces · 4 chambres · 151 m² Bellevue, Meudon (92190) Version: 1.2.0 RENOVATION 2",
-   "url": "https://www.bellesdemeures.com/271761089/detail.htm",
-   "surface": 151.0,
-   "rooms": 6,
-   "price": 1075000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-27",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "273331545",
-   "aliases": [
-    "267860211",
-    "273331545"
-   ],
-   "fingerprint": "meudon|170|6",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "1 / 19 D 1 090 000 € Maison à vendre 6 pièces · 4 chambres · 170 m² · 266 m² de terrain Meudon (92190) Version: 1.2.0 Im",
-   "url": "https://www.bellesdemeures.com/273331545/detail.htm",
-   "surface": 170.0,
-   "rooms": 6,
-   "price": 1090000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279486137",
-   "aliases": [
-    "279486137"
-   ],
-   "fingerprint": "meudon|171|8",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 12 D 1 160 000 € Maison à vendre 8 pièces · 5 chambres · 171 m² · 1 200 m² de terrain Val Fleury, Meudon (92190) Ver",
-   "url": "https://www.bellesdemeures.com/279486137/detail.htm",
-   "surface": 171.0,
-   "rooms": 8,
-   "price": 1160000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26JYDPADZJC4",
-   "aliases": [
-    "274043897",
-    "sl_26G1XAWX3XQ7",
-    "sl_26JYDPADZJC4",
-    "sl_26VDMJQT2GJR",
-    "sl_26XRM6QT1AD9",
-    "sl_26Y2U9MNN7PK",
-    "sl_26Y7RPR2YLXA"
-   ],
-   "fingerprint": "meudon|135|6",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "1 / 17 D 970 000 € Maison à vendre 6 pièces · 4 chambres · 135 m² · 240 m² de terrain Le Centre, Meudon (92190) Version:",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26JYDPADZJC4",
-   "surface": 135.0,
-   "rooms": 6,
-   "price": 970000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26STEN5IXLBN",
-   "aliases": [
-    "sl_26STEN5IXLBN"
-   ],
-   "fingerprint": "meudon|78|4",
-   "commune": "meudon",
-   "quartier": "Bellevue, Meudon",
-   "title": "1 / 19 Nouveau G 1 070 000 € Maison à vendre 4 pièces · 3 chambres · 78 m² · 330 m² de terrain Bellevue, Meudon (92190) ",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26STEN5IXLBN",
-   "surface": 78.0,
-   "rooms": 4,
-   "price": 1070000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-31",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26I1JYNKM3YP",
-   "aliases": [
-    "252269633",
-    "274583123",
-    "sl_26I1JYNKM3YP",
-    "sl_26ZA246PES2J"
-   ],
-   "fingerprint": "meudon|140|5",
-   "commune": "meudon",
-   "quartier": "Bas Meudon, Meudon",
-   "title": "1 / 16 Nouveau C 1 150 000 € Maison à vendre 5 pièces · 4 chambres · 140 m² · 138 m² de terrain Bas Meudon, Meudon (9219",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26I1JYNKM3YP",
-   "surface": 140.0,
-   "rooms": 5,
-   "price": 1150000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-11",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26UYGML18IZQ",
-   "aliases": [
-    "279414921",
-    "280037357",
-    "280405289",
-    "280658727",
-    "281063659",
-    "281511575",
-    "sl_266ANXGBDWNU",
-    "sl_269V4U3MFKZK",
-    "sl_26A2H2KLPY26",
-    "sl_26UYGML18IZQ",
-    "sl_26VHPUT3M5AZ"
-   ],
-   "fingerprint": "meudon|190|7",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 17 Nouveau D 1 050 000 € Maison à vendre 7 pièces · 5 chambres · 190 m² Val Fleury, Meudon (92190) Version: 1.2.0 Da",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26UYGML18IZQ",
-   "surface": 190.0,
-   "rooms": 7,
-   "price": 1050000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-10",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_2647HVUK9H56",
-   "aliases": [
-    "197669363",
-    "265788347",
-    "sl_2647HVUK9H56",
-    "sl_26FYNKCL4BLA"
-   ],
-   "fingerprint": "meudon|138|6",
-   "commune": "meudon",
-   "quartier": "Bas Meudon, Meudon",
-   "title": "1 / 14 D 750 000 € Maison à vendre 6 pièces · 4 chambres · 138 m² · 120 m² de terrain Bas Meudon, Meudon (92190) Version",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/2647HVUK9H56",
-   "surface": 138.0,
-   "rooms": 6,
-   "price": 750000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3200,7 +2879,302 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "271761089",
+   "aliases": [
+    "268754763",
+    "271761089",
+    "sl_269T6X7ERHNI"
+   ],
+   "fingerprint": "meudon|151|6",
+   "commune": "meudon",
+   "quartier": "Bellevue, Meudon",
+   "title": "1 / 13 E 1 075 000 € Maison à vendre 6 pièces · 4 chambres · 151 m² Bellevue, Meudon (92190) Version: 1.2.0 RENOVATION 2",
+   "url": "https://www.bellesdemeures.com/271761089/detail.htm",
+   "surface": 151.0,
+   "rooms": 6,
+   "price": 1075000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-27",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "273331545",
+   "aliases": [
+    "267860211",
+    "273331545"
+   ],
+   "fingerprint": "meudon|170|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 19 D 1 090 000 € Maison à vendre 6 pièces · 4 chambres · 170 m² · 266 m² de terrain Meudon (92190) Version: 1.2.0 Im",
+   "url": "https://www.bellesdemeures.com/273331545/detail.htm",
+   "surface": 170.0,
+   "rooms": 6,
+   "price": 1090000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283170067",
+   "aliases": [
+    "252269633",
+    "274583123",
+    "283170067",
+    "sl_26I1JYNKM3YP",
+    "sl_26ZA246PES2J"
+   ],
+   "fingerprint": "meudon|140|6",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 12 Nouveau D 1 200 000 € Maison à vendre 6 pièces · 4 chambres · 140 m² · 444 m² de terrain Val Fleury, Meudon (9219",
+   "url": "https://www.bellesdemeures.com/283170067/detail.htm",
+   "surface": 140.0,
+   "rooms": 6,
+   "price": 1150000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-07-11",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279486137",
+   "aliases": [
+    "279486137"
+   ],
+   "fingerprint": "meudon|171|8",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 12 D 1 160 000 € Maison à vendre 8 pièces · 5 chambres · 171 m² · 1 200 m² de terrain Val Fleury, Meudon (92190) Ver",
+   "url": "https://www.bellesdemeures.com/279486137/detail.htm",
+   "surface": 171.0,
+   "rooms": 8,
+   "price": 1160000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26JYDPADZJC4",
+   "aliases": [
+    "274043897",
+    "sl_26G1XAWX3XQ7",
+    "sl_26JYDPADZJC4",
+    "sl_26VDMJQT2GJR",
+    "sl_26XRM6QT1AD9",
+    "sl_26Y2U9MNN7PK",
+    "sl_26Y7RPR2YLXA"
+   ],
+   "fingerprint": "meudon|135|6",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "1 / 17 D 970 000 € Maison à vendre 6 pièces · 4 chambres · 135 m² · 240 m² de terrain Le Centre, Meudon (92190) Version:",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26JYDPADZJC4",
+   "surface": 135.0,
+   "rooms": 6,
+   "price": 970000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26STEN5IXLBN",
+   "aliases": [
+    "sl_26STEN5IXLBN"
+   ],
+   "fingerprint": "meudon|78|4",
+   "commune": "meudon",
+   "quartier": "Bellevue, Meudon",
+   "title": "1 / 19 Nouveau G 1 070 000 € Maison à vendre 4 pièces · 3 chambres · 78 m² · 330 m² de terrain Bellevue, Meudon (92190) ",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26STEN5IXLBN",
+   "surface": 78.0,
+   "rooms": 4,
+   "price": 1070000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26MX4GCCKMFI",
+   "aliases": [
+    "274118941",
+    "sl_25R7ZQXBKB6P",
+    "sl_26EIIMFSY7I1",
+    "sl_26FCX31JY9VT",
+    "sl_26JWLS5AXRRM",
+    "sl_26MX4GCCKMFI",
+    "sl_26QQDFBFFSQY"
+   ],
+   "fingerprint": "meudon|140|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 15 Nouveau D 949 000 € Maison à vendre 6 pièces · 3 chambres · 140,4 m² · 92 m² de terrain Meudon (92190) Version: 1",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26MX4GCCKMFI",
+   "surface": 140.4,
+   "rooms": 6,
+   "price": 949000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-07-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26UYGML18IZQ",
+   "aliases": [
+    "279414921",
+    "280037357",
+    "280405289",
+    "280658727",
+    "281063659",
+    "281511575",
+    "sl_266ANXGBDWNU",
+    "sl_269V4U3MFKZK",
+    "sl_26A2H2KLPY26",
+    "sl_26UYGML18IZQ",
+    "sl_26VHPUT3M5AZ"
+   ],
+   "fingerprint": "meudon|190|7",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 17 Nouveau D 1 050 000 € Maison à vendre 7 pièces · 5 chambres · 190 m² Val Fleury, Meudon (92190) Version: 1.2.0 Da",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26UYGML18IZQ",
+   "surface": 190.0,
+   "rooms": 7,
+   "price": 1050000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_2662VXR43MPB",
+   "aliases": [
+    "sl_2662VXR43MPB"
+   ],
+   "fingerprint": "meudon|90|4",
+   "commune": "meudon",
+   "quartier": "Bas Meudon, Meudon",
+   "title": "1 / 19 A 875 000 € Maison de plain-pied à vendre • Première occupation 4 pièces · 3 chambres · 90 m² Bas Meudon, Meudon ",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/2662VXR43MPB",
+   "surface": 90.0,
+   "rooms": 4,
+   "price": 875000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26NY8F7GDQ3K",
+   "aliases": [
+    "sl_26IL1SU66G9G",
+    "sl_26NY8F7GDQ3K"
+   ],
+   "fingerprint": "meudon|156|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 18 Nouveau D 1 200 000 € Maison à vendre 6 pièces · 4 chambres · 155,5 m² · 444 m² de terrain Meudon (92190) Version",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26NY8F7GDQ3K",
+   "surface": 155.5,
+   "rooms": 6,
+   "price": 1200000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_2647HVUK9H56",
+   "aliases": [
+    "197669363",
+    "265788347",
+    "sl_2647HVUK9H56",
+    "sl_26FYNKCL4BLA"
+   ],
+   "fingerprint": "meudon|138|6",
+   "commune": "meudon",
+   "quartier": "Bas Meudon, Meudon",
+   "title": "1 / 14 D 750 000 € Maison à vendre 6 pièces · 4 chambres · 138 m² · 120 m² de terrain Bas Meudon, Meudon (92190) Version",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/2647HVUK9H56",
+   "surface": 138.0,
+   "rooms": 6,
+   "price": 750000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26LH68WCY8GK",
+   "aliases": [
+    "sl_26IRV3DU3XJR",
+    "sl_26LH68WCY8GK"
+   ],
+   "fingerprint": "meudon|93|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 14 Nouveau C 1 080 000 € Maison à vendre 6 pièces · 1 chambre · 92,8 m² · 305 m² de terrain Meudon (92190) Version: ",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26LH68WCY8GK",
+   "surface": 92.8,
+   "rooms": 6,
+   "price": 1080000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26HNPZW5J9MV",
+   "aliases": [
+    "sl_267BSL7QFKSR",
+    "sl_26HNPZW5J9MV"
+   ],
+   "fingerprint": "meudon|200|8",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 15 E 1 140 000 € Maison à vendre 8 pièces · 6 chambres · 200 m² · 480 m² de terrain Val Fleury, Meudon (92190) Versi",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26HNPZW5J9MV",
+   "surface": 200.0,
+   "rooms": 8,
+   "price": 1140000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3220,7 +3194,7 @@
    "agency": "",
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3240,52 +3214,11 @@
    "agency": "",
    "first_seen": "2026-10-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "sl_26ZMJPX1T2P4",
-   "aliases": [
-    "275458771",
-    "sl_26ZMJPX1T2P4"
-   ],
-   "fingerprint": "meudon|153|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 8 D 835 000 € Maison de plain-pied à vendre 6 pièces · 4 chambres · 153 m² · 108 m² de terrain Val Fleury, Meudon (9",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26ZMJPX1T2P4",
-   "surface": 153.0,
-   "rooms": 6,
-   "price": 835000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_262RI9TBM26N",
-   "aliases": [
-    "sl_262RI9TBM26N"
-   ],
-   "fingerprint": "meudon|178|6",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "1 / 14 Nouveau G 799 000 € Maison à vendre 6 pièces · 4 chambres · 178 m² · 262 m² de terrain Meudon (92190) Version: 1.",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/262RI9TBM26N",
-   "surface": 178.0,
-   "rooms": 6,
-   "price": 799000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_266LNDR976LX",
+   "canonical_id": "sl_26FP63TPXEN2",
    "aliases": [
     "sl_266LNDR976LX",
     "sl_26FP63TPXEN2"
@@ -3293,8 +3226,8 @@
    "fingerprint": "chaville|140|7",
    "commune": "chaville",
    "quartier": "Étang de Brisemiche, Chaville",
-   "title": "1 / 14 C 848 000 € Maison à vendre 7 pièces · 5 chambres · 140 m² · 227 m² de terrain Étang de Brisemiche, Chaville (923",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/266LNDR976LX",
+   "title": "1 / 30 Nouveau C 848 000 € Maison à vendre 7 pièces · 5 chambres · 140 m² · 227 m² de terrain Étang de Brisemiche, Chavi",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26FP63TPXEN2",
    "surface": 140.0,
    "rooms": 7,
    "price": 848000,
@@ -3302,7 +3235,56 @@
    "agency": "",
    "first_seen": "2026-10-25",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26BK1EP3GQKZ",
+   "aliases": [
+    "271686847",
+    "273068595",
+    "274663217",
+    "275410613",
+    "sl_26BK1EP3GQKZ",
+    "sl_26F7MNQXLHYQ",
+    "sl_26GW4HM4L7XW",
+    "sl_26P31UYUJ3ES",
+    "sl_26XWP6NUN69I",
+    "sl_26ZFKJICMUWD"
+   ],
+   "fingerprint": "chaville|150|7",
+   "commune": "chaville",
+   "quartier": "Étang Saint Denis, Chaville",
+   "title": "1 / 16 C 760 000 € Maison à vendre 7 pièces · 5 chambres · 150 m² · 250 m² de terrain Étang Saint Denis, Chaville (92370",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26BK1EP3GQKZ",
+   "surface": 150.0,
+   "rooms": 7,
+   "price": 760000,
+   "n_mandats": 3,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "sl_26AMXGTTKIEW",
+   "aliases": [
+    "sl_26AMXGTTKIEW"
+   ],
+   "fingerprint": "chaville|111|6",
+   "commune": "chaville",
+   "quartier": "Les Petits Bois, Chaville",
+   "title": "1 / 12 E 750 000 € Maison à vendre 6 pièces · 4 chambres · 110,9 m² · 288 m² de terrain Les Petits Bois, Chaville (92370",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26AMXGTTKIEW",
+   "surface": 110.9,
+   "rooms": 6,
+   "price": 750000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3326,36 +3308,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26GW4HM4L7XW",
-   "aliases": [
-    "271686847",
-    "273068595",
-    "274663217",
-    "275410613",
-    "sl_26BK1EP3GQKZ",
-    "sl_26F7MNQXLHYQ",
-    "sl_26GW4HM4L7XW",
-    "sl_26P31UYUJ3ES",
-    "sl_26XWP6NUN69I",
-    "sl_26ZFKJICMUWD"
-   ],
-   "fingerprint": "chaville|150|6",
-   "commune": "chaville",
-   "quartier": "Étang Saint Denis, Chaville",
-   "title": "1 / 16 Nouveau C 760 000 € Maison à vendre 6 pièces · 3 chambres · 150 m² · 150 m² de terrain Étang Saint Denis, Chavill",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26GW4HM4L7XW",
-   "surface": 150.0,
-   "rooms": 6,
-   "price": 760000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3377,7 +3330,7 @@
    "fingerprint": "chaville|120|5",
    "commune": "chaville",
    "quartier": "Monesse-Roger Salendro, Chaville",
-   "title": "1 / 12 Nouveau C 729 000 € Maison à vendre 5 pièces · 4 chambres · 120 m² Monesse-Roger Salendro, Chaville (92370) Versi",
+   "title": "1 / 12 C 729 000 € Maison à vendre 5 pièces · 4 chambres · 120 m² Monesse-Roger Salendro, Chaville (92370) Version: 1.2.",
    "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/269V7NGZANLN",
    "surface": 120.0,
    "rooms": 5,
@@ -3386,7 +3339,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3406,70 +3359,51 @@
    "agency": "",
    "first_seen": "2026-10-19",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "sl_26N72DSMU5G6",
+   "canonical_id": "sl_26M9P7PHM2ZE",
    "aliases": [
+    "273778541",
+    "sl_26M9P7PHM2ZE",
     "sl_26N72DSMU5G6",
     "sl_26PUFHZJFNP7",
     "sl_26X3PNISWYTQ"
    ],
-   "fingerprint": "chaville|121|5",
+   "fingerprint": "chaville|122|5",
    "commune": "chaville",
    "quartier": "Étang de Brisemiche, Chaville",
-   "title": "1 / 13 D 880 000 € Maison à vendre 5 pièces · 3 chambres · 121 m² · 550 m² de terrain Étang de Brisemiche, Chaville (923",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26N72DSMU5G6",
-   "surface": 121.0,
+   "title": "1 / 16 D 880 000 € Maison à vendre 5 pièces · 3 chambres · 122 m² · 530 m² de terrain Étang de Brisemiche, Chaville (923",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26M9P7PHM2ZE",
+   "surface": 122.0,
    "rooms": 5,
    "price": 880000,
-   "n_mandats": 1,
+   "n_mandats": 2,
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
-   "canonical_id": "sl_26UT18NS4P98",
+   "canonical_id": "sl_26E86HKA8YKC",
    "aliases": [
-    "272296747",
-    "sl_26UT18NS4P98"
+    "sl_26E86HKA8YKC"
    ],
-   "fingerprint": "chaville|158|6",
-   "commune": "chaville",
-   "quartier": "Pavé des Gardes, Chaville",
-   "title": "1 / 20 D 990 000 € Maison à vendre 6 pièces · 4 chambres · 157,9 m² · 227 m² de terrain Pavé des Gardes, Chaville (92370",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26UT18NS4P98",
-   "surface": 157.9,
-   "rooms": 6,
-   "price": 990000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-06-14",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26X9H61THFRP",
-   "aliases": [
-    "sl_26X9H61THFRP"
-   ],
-   "fingerprint": "viroflay|140|5",
+   "fingerprint": "viroflay|112|4",
    "commune": "viroflay",
-   "quartier": "La Ville Au Bois, Viroflay",
-   "title": "1 / 12 C 950 250 € Maison à vendre 5 pièces · 4 chambres · 140,5 m² · 111 m² de terrain La Ville Au Bois, Viroflay (7822",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/26X9H61THFRP",
-   "surface": 140.5,
-   "rooms": 5,
-   "price": 950250,
+   "quartier": "Viroflay",
+   "title": "1 / 18 Nouveau D 850 000 € Maison à vendre 4 pièces · 3 chambres · 112 m² · 199 m² de terrain Viroflay (78220) Version: ",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/26E86HKA8YKC",
+   "surface": 112.0,
+   "rooms": 4,
+   "price": 850000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-11-16",
+   "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3489,7 +3423,7 @@
    "agency": "",
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3553,7 +3487,7 @@
    "agency": "",
    "first_seen": "2026-04-02",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3573,7 +3507,7 @@
    "agency": "",
    "first_seen": "2026-08-28",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3593,7 +3527,7 @@
    "agency": "",
    "first_seen": "2026-10-19",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3614,7 +3548,7 @@
    "agency": "",
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3635,7 +3569,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3655,7 +3589,7 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3675,7 +3609,7 @@
    "agency": "",
    "first_seen": "2026-11-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3696,7 +3630,7 @@
    "agency": "",
    "first_seen": "2026-11-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-19",
    "misses": 0
   },
   {
@@ -3717,8 +3651,384 @@
    "agency": "",
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61708302",
+   "aliases": [
+    "aetm_61708302"
+   ],
+   "fingerprint": "sevres|110|4",
+   "commune": "sevres",
+   "quartier": "Sèvres",
+   "title": "SEVRES Bruyères Maison 4 pièces sur un terrain de 270 m² 110m² - 650 000 € dont 4% TTC d'honoraires",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61708302/maison-4-pieces-sur-un-terrain-de-270-m2.html",
+   "surface": 110.0,
+   "rooms": 4,
+   "price": 650000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-11-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61639328",
+   "aliases": [
+    "283027353",
+    "aetm_61639328"
+   ],
+   "fingerprint": "meudon|210|7",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "MEUDON Stalingrad Maison 7 pièces sur un terrain de 115m² 210m² - 1 300 000 €",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61639328/maison-7-pieces-sur-un-terrain-de-115m2.html",
+   "surface": 210.0,
+   "rooms": 7,
+   "price": 1300000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61608794",
+   "aliases": [
+    "aetm_61608794"
+   ],
+   "fingerprint": "meudon|51|0",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "MEUDON Maison Meudon vue Paris 51m² - 390 000 €",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61608794/maison-meudon-vue-paris.html",
+   "surface": 51.0,
+   "rooms": null,
+   "price": 390000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61604873",
+   "aliases": [
+    "282932031",
+    "aetm_61604873"
+   ],
+   "fingerprint": "meudon|240|7",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "MEUDON Maison 7 pièces sur un terrain de 422 m² 240m² - 1 875 000 €",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61604873/maison-7-pieces-sur-un-terrain-de-422-m2.html",
+   "surface": 240.0,
+   "rooms": 7,
+   "price": 1875000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61754874",
+   "aliases": [
+    "agence_principale_sevres_60977072",
+    "agence_principale_sevres_61444845",
+    "agence_principale_sevres_61453910",
+    "agence_principale_sevres_61542688",
+    "agence_principale_sevres_61666220",
+    "agence_principale_sevres_61707327",
+    "agence_principale_sevres_61719915",
+    "agence_principale_sevres_61754874"
+   ],
+   "fingerprint": "sevres|80|4",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Référence 735-S SEVRES RIVE GAUCHE - MAISON DE CHARME 545 000 € 4 pièces 80 m² EXCLUSIVITE AGENCE PRINCIPALE À quelques ",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61754874/sevres-rive-gauche-maison-de-charme.html",
+   "surface": 80.0,
+   "rooms": 4,
+   "price": 545000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-07-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61703030",
+   "aliases": [
+    "278671965",
+    "agence_principale_sevres_60807699",
+    "agence_principale_sevres_61454238",
+    "agence_principale_sevres_61703030"
+   ],
+   "fingerprint": "sevres|235|12",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Exclusif Référence 661-S SEVRES RIVE GAUCHE - DEMEURE DE CHARME 1 270 000 € 12 pièces 235 m² EXCLUSIVITÉ AGENCE PRINCIPA",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61703030/sevres-rive-gauche-demeure-de-charme.html",
+   "surface": 235.0,
+   "rooms": 12,
+   "price": 1270000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-07-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61642705",
+   "aliases": [
+    "agence_principale_sevres_61528042",
+    "agence_principale_sevres_61642705"
+   ],
+   "fingerprint": "ville-d'avray|130|6",
+   "commune": "ville-d'avray",
+   "quartier": "Rive Droite, Ville-d'Avray",
+   "title": "Exclusif Référence 701-S SEVRES RIVE DROITE - MAISON DE CHARME 965 000 € 6 pièces 130 m² EXCLUSIVITÉ AGENCE PRINCIPALE -",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61642705/sevres-rive-droite-maison-de-charme.html",
+   "surface": 130.0,
+   "rooms": 6,
+   "price": 965000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-09-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61468711",
+   "aliases": [
+    "agence_principale_sevres_61468711"
+   ],
+   "fingerprint": "sevres|80|4",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Référence 721-S Sèvres Rive Gauche - Maison de charme avec extérieur, proche gare 595 000 € 4 pièces 80 m² À proximité d",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61468711/sevres-rive-gauche-maison-de-charme-avec-exterieur-proche-gare.html",
+   "surface": 80.0,
+   "rooms": 4,
+   "price": 595000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-11-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286077509",
+   "aliases": [
+    "286077509",
+    "agence_principale_sevres_61662791"
+   ],
+   "fingerprint": "sevres|235|7",
+   "commune": "sevres",
+   "quartier": "Beau Site-Pommerets-Binelles, Sèvres",
+   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE SÈVRES Située sur la Rive Gauche, cette maison d'architecte séduit par ses beaux volumes, ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47091/286077509/#",
+   "surface": 235.0,
+   "rooms": 7,
+   "price": 1590000,
+   "n_mandats": 2,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-11-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "286268517",
+   "aliases": [
+    "276506075",
+    "276992561",
+    "277415693",
+    "277923127",
+    "278469257",
+    "279299885",
+    "279627613",
+    "280238089",
+    "280803795",
+    "281461035",
+    "282146547",
+    "282862959",
+    "283636901",
+    "284443061",
+    "285361703",
+    "286268517"
+   ],
+   "fingerprint": "saint-cloud|360|7",
+   "commune": "saint-cloud",
+   "quartier": "Centre, Saint-Cloud",
+   "title": "MONTRETOUT Square's International vous propose une maison de maître de 300m2 implantée sur une parcelle de 1100m2, avec ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/286268517/#",
+   "surface": 360.0,
+   "rooms": 7,
+   "price": 2590000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "279425193",
+   "aliases": [
+    "279425193"
+   ],
+   "fingerprint": "marnes-la-coquette|345|10",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Au cœur du bourg historique de Marnes-la-Coquette, cette charmante maison de ville de 340 m², édifiée à la fin du 18e si",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279425193/#",
+   "surface": 345.0,
+   "rooms": 10,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "281752041",
+   "aliases": [
+    "278926243",
+    "279598909",
+    "280375321",
+    "281500245",
+    "281752041"
+   ],
+   "fingerprint": "viroflay|191|8",
+   "commune": "viroflay",
+   "quartier": "Rive Gauche, Viroflay",
+   "title": "Au cœur du quartier du Louvre, l'un des secteurs historiques de Viroflay organisé autour de ses rues en étoile et de la ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281752041/",
+   "surface": 191.0,
+   "rooms": 8,
+   "price": 1050000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "279565811",
+   "aliases": [
+    "271096525",
+    "279565811"
+   ],
+   "fingerprint": "versailles|183|8",
+   "commune": "versailles",
+   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
+   "title": "Maison meulière de caractère – 6 chambres – Garage et jardin Idéalement située à deux pas du prestigieux lycée privé Sai",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/279565811/",
+   "surface": 183.0,
+   "rooms": 8,
+   "price": 1025000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
    "last_seen": "2026-11-16",
    "misses": 0
+  },
+  {
+   "canonical_id": "283985557",
+   "aliases": [
+    "283985557"
+   ],
+   "fingerprint": "sevres|200|6",
+   "commune": "sevres",
+   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
+   "title": "1 / 9 E 1 090 000 € Maison à vendre 6 pièces · 4 chambres · 200 m² · 642 m² de terrain Ernest Renan-Chataigneraie, Sèvre",
+   "url": "https://www.bellesdemeures.com/283985557/detail.htm",
+   "surface": 200.0,
+   "rooms": 6,
+   "price": 1090000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "sl_26EDUJTRW59M",
+   "aliases": [
+    "sl_26EDUJTRW59M",
+    "sl_26I6K4D6QCHL"
+   ],
+   "fingerprint": "meudon|106|4",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 8 Nouveau B 840 000 € Maison à vendre 4 pièces · 2 chambres · 105,8 m² Val Fleury, Meudon (92190) Version: 1.2.0 MEU",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26EDUJTRW59M",
+   "surface": 105.8,
+   "rooms": 4,
+   "price": 870000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-10-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "sl_26ZMJPX1T2P4",
+   "aliases": [
+    "275458771",
+    "sl_26ZMJPX1T2P4"
+   ],
+   "fingerprint": "meudon|153|6",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "1 / 8 D 835 000 € Maison de plain-pied à vendre 6 pièces · 4 chambres · 153 m² · 108 m² de terrain Val Fleury, Meudon (9",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26ZMJPX1T2P4",
+   "surface": 153.0,
+   "rooms": 6,
+   "price": 835000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
+  },
+  {
+   "canonical_id": "sl_262RI9TBM26N",
+   "aliases": [
+    "sl_262RI9TBM26N"
+   ],
+   "fingerprint": "meudon|178|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 14 Nouveau G 799 000 € Maison à vendre 6 pièces · 4 chambres · 178 m² · 262 m² de terrain Meudon (92190) Version: 1.",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/262RI9TBM26N",
+   "surface": 178.0,
+   "rooms": 6,
+   "price": 799000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "misses": 1
   },
   {
    "canonical_id": "sl_26MGYE9H2MVB",
@@ -3749,177 +4059,6 @@
    "first_seen": "2026-04-22",
    "first_seen_estimated": true,
    "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "aetm_61708302",
-   "aliases": [
-    "aetm_61708302"
-   ],
-   "fingerprint": "sevres|110|4",
-   "commune": "sevres",
-   "quartier": "Sèvres",
-   "title": "SEVRES Bruyères Maison 4 pièces sur un terrain de 270 m² 110m² - 650 000 € dont 4% TTC d'honoraires",
-   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61708302/maison-4-pieces-sur-un-terrain-de-270-m2.html",
-   "surface": 110.0,
-   "rooms": 4,
-   "price": 650000,
-   "n_mandats": 1,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-11-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "aetm_61608794",
-   "aliases": [
-    "aetm_61608794"
-   ],
-   "fingerprint": "meudon|51|0",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "MEUDON Maison Meudon vue Paris 51m² - 390 000 €",
-   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61608794/maison-meudon-vue-paris.html",
-   "surface": 51.0,
-   "rooms": null,
-   "price": 390000,
-   "n_mandats": 1,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61719915",
-   "aliases": [
-    "agence_principale_sevres_60977072",
-    "agence_principale_sevres_61444845",
-    "agence_principale_sevres_61453910",
-    "agence_principale_sevres_61542688",
-    "agence_principale_sevres_61666220",
-    "agence_principale_sevres_61707327",
-    "agence_principale_sevres_61719915"
-   ],
-   "fingerprint": "sevres|80|4",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Référence 735-S SEVRES RIVE GAUCHE - MAISON DE CHARME 545 000 € 4 pièces 80 m² EXCLUSIVITE AGENCE PRINCIPALE À quelques ",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61719915/sevres-rive-gauche-maison-de-charme.html",
-   "surface": 80.0,
-   "rooms": 4,
-   "price": 545000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-07-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61703030",
-   "aliases": [
-    "278671965",
-    "agence_principale_sevres_60807699",
-    "agence_principale_sevres_61454238",
-    "agence_principale_sevres_61703030"
-   ],
-   "fingerprint": "sevres|235|12",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Exclusif Référence 661-S SEVRES RIVE GAUCHE - DEMEURE DE CHARME 1 270 000 € 12 pièces 235 m² EXCLUSIVITÉ AGENCE PRINCIPA",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61703030/sevres-rive-gauche-demeure-de-charme.html",
-   "surface": 235.0,
-   "rooms": 12,
-   "price": 1270000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-07-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61642705",
-   "aliases": [
-    "agence_principale_sevres_61528042",
-    "agence_principale_sevres_61642705"
-   ],
-   "fingerprint": "ville-d'avray|130|6",
-   "commune": "ville-d'avray",
-   "quartier": "Rive Droite, Ville-d'Avray",
-   "title": "Exclusif Référence 701-S SEVRES RIVE DROITE - MAISON DE CHARME 965 000 € 6 pièces 130 m² EXCLUSIVITÉ AGENCE PRINCIPALE -",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61642705/sevres-rive-droite-maison-de-charme.html",
-   "surface": 130.0,
-   "rooms": 6,
-   "price": 965000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-09-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61468711",
-   "aliases": [
-    "agence_principale_sevres_61468711"
-   ],
-   "fingerprint": "sevres|80|4",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Référence 721-S Sèvres Rive Gauche - Maison de charme avec extérieur, proche gare 595 000 € 4 pièces 80 m² À proximité d",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61468711/sevres-rive-gauche-maison-de-charme-avec-exterieur-proche-gare.html",
-   "surface": 80.0,
-   "rooms": 4,
-   "price": 595000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281550089",
-   "aliases": [
-    "281550089",
-    "281619759"
-   ],
-   "fingerprint": "saint-cloud|317|8",
-   "commune": "saint-cloud",
-   "quartier": "Centre, Saint-Cloud",
-   "title": "En Exclusivité - À l'abri des regards, au coeur d'un environnement résidentiel recherché de Saint-Cloud, ce loft familia",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/281550089/#",
-   "surface": 317.0,
-   "rooms": 8,
-   "price": 1795000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-13",
-   "misses": 1
-  },
-  {
-   "canonical_id": "278781575",
-   "aliases": [
-    "278781575"
-   ],
-   "fingerprint": "saint-cloud|258|10",
-   "commune": "saint-cloud",
-   "quartier": "Centre, Saint-Cloud",
-   "title": "Située dans une allée privée et sécurisée d'un des quartiers les plus prisé de Saint-Cloud, à proximité des commerces et",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/278781575/#",
-   "surface": 258.0,
-   "rooms": 10,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-13",
    "misses": 1
   },
   {
@@ -3945,30 +4084,7 @@
    "first_seen": "2026-06-17",
    "first_seen_estimated": true,
    "last_seen": "2026-11-13",
-   "misses": 1
-  },
-  {
-   "canonical_id": "285584881",
-   "aliases": [
-    "282049515",
-    "282919521",
-    "284769657",
-    "285584881"
-   ],
-   "fingerprint": "meudon|183|7",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "MEUDON VAL FLEURY - Au cœur du quartier prisé de Meudon Val Fleury, STONEO vous propose en exclusivité cette charmante m",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/285584881/#",
-   "surface": 183.0,
-   "rooms": 7,
-   "price": 1245600,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_26YK8LWPPZBR",
@@ -3988,7 +4104,7 @@
    "first_seen": "2026-11-10",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_267D3UL8MWID",
@@ -4013,7 +4129,7 @@
    "first_seen": "2026-06-07",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_26YCAJ7IU7B9",
@@ -4034,28 +4150,7 @@
    "first_seen": "2026-08-06",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
-  },
-  {
-   "canonical_id": "sl_26M9P7PHM2ZE",
-   "aliases": [
-    "273778541",
-    "sl_26M9P7PHM2ZE"
-   ],
-   "fingerprint": "chaville|122|5",
-   "commune": "chaville",
-   "quartier": "Étang de Brisemiche, Chaville",
-   "title": "1 / 16 D 1 100 000 € Maison à vendre 5 pièces · 3 chambres · 122 m² · 530 m² de terrain Étang de Brisemiche, Chaville (9",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26M9P7PHM2ZE",
-   "surface": 122.0,
-   "rooms": 5,
-   "price": 1100000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_26VS9MWVBGSG",
@@ -4077,7 +4172,7 @@
    "first_seen": "2026-08-28",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_26GNVYCPDLSQ",
@@ -4098,7 +4193,7 @@
    "first_seen": "2026-08-19",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "sl_268YCJ3IVJTU",
@@ -4118,97 +4213,6 @@
    "first_seen": "2026-11-13",
    "first_seen_estimated": false,
    "last_seen": "2026-11-13",
-   "misses": 1
-  },
-  {
-   "canonical_id": "sl_26E86HKA8YKC",
-   "aliases": [
-    "sl_26E86HKA8YKC"
-   ],
-   "fingerprint": "viroflay|112|4",
-   "commune": "viroflay",
-   "quartier": "Viroflay",
-   "title": "1 / 18 D 850 000 € Maison à vendre 4 pièces · 3 chambres · 112 m² · 199 m² de terrain Viroflay (78220) Version: 1.2.0 Si",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/26E86HKA8YKC",
-   "surface": 112.0,
-   "rooms": 4,
-   "price": 850000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-13",
-   "misses": 1
-  },
-  {
-   "canonical_id": "261141129",
-   "aliases": [
-    "261141129"
-   ],
-   "fingerprint": "chaville|310|8",
-   "commune": "chaville",
-   "quartier": "Les Petits Bois, Chaville",
-   "title": "UN CHARME FOU POUR CETTE GRANDE MAISON MODERNE ET RARE DANS SES VOLUMES ET CONCEPTION. Située dans un secteur très prisé",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/261141129/#",
-   "surface": 310.0,
-   "rooms": 8,
-   "price": 1300000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 2
-  },
-  {
-   "canonical_id": "285581221",
-   "aliases": [
-    "274124335",
-    "275204623",
-    "275208365",
-    "275501899",
-    "275611365",
-    "276178359",
-    "276178363",
-    "278290425",
-    "278290429",
-    "278724023",
-    "279188037",
-    "279524299",
-    "279524301",
-    "279646489",
-    "279948851",
-    "280390727",
-    "280563521",
-    "280854981",
-    "280868815",
-    "281713049",
-    "281983479",
-    "282306543",
-    "282537739",
-    "283017135",
-    "283682963",
-    "283682967",
-    "283969085",
-    "285581221",
-    "285581223",
-    "aetm_60937806",
-    "sl_266YFX9ZWN91",
-    "sl_26Z5E626BCGJ"
-   ],
-   "fingerprint": "sevres|190|6",
-   "commune": "sevres",
-   "quartier": "Bruyères-Acacias-Fonceaux, Sèvres",
-   "title": "Sèvres Rive Gauche – Maison familiale de 190 m² avec jardin, stationnement et borne de recharge électrique. L'agence Sai",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47088/285581221/",
-   "surface": 190.08,
-   "rooms": 6,
-   "price": 1150000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-07-18",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-10",
    "misses": 2
   },
   {
@@ -4231,156 +4235,6 @@
    "first_seen_estimated": true,
    "last_seen": "2026-11-10",
    "misses": 0
-  },
-  {
-   "canonical_id": "282782901",
-   "aliases": [
-    "282782901"
-   ],
-   "fingerprint": "versailles|228|9",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "Dans le quartier résidentiel de Porchefontaine, cette maison en partie en meulière offre 147 m² habitables, 82 m² de sur",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282782901/",
-   "surface": 228.0,
-   "rooms": 9,
-   "price": 1290000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 0
-  },
-  {
-   "canonical_id": "282426729",
-   "aliases": [
-    "273280367",
-    "282426729"
-   ],
-   "fingerprint": "versailles|151|5",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "Située dans le quartier très recherché de Porchefontaine à Versailles, cette agréable maison baignée de lumière développ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282426729/",
-   "surface": 151.0,
-   "rooms": 5,
-   "price": 1210000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26VYQN67DWZZ",
-   "aliases": [
-    "272266513",
-    "278382549",
-    "agence_principale_sevres_60816496",
-    "agence_principale_sevres_61446566",
-    "agence_principale_sevres_61547954",
-    "agence_principale_sevres_61562220",
-    "agence_principale_sevres_61702523",
-    "sl_26BBDKBNG4G2",
-    "sl_26VYQN67DWZZ"
-   ],
-   "fingerprint": "sevres|115|6",
-   "commune": "sevres",
-   "quartier": "Bruyères-Acacias-Fonceaux, Sèvres",
-   "title": "1 / 13 G 745 000 € Maison à vendre 6 pièces · 4 chambres · 115 m² · 406 m² de terrain Bruyères-Acacias-Fonceaux, Sèvres ",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/sevres-92310/26VYQN67DWZZ",
-   "surface": 115.0,
-   "rooms": 6,
-   "price": 745000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-06-14",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-10",
-   "misses": 2
-  },
-  {
-   "canonical_id": "264744529",
-   "aliases": [
-    "264744529"
-   ],
-   "fingerprint": "meudon|97|6",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "1 / 12 721 000 € Maison à vendre 6 pièces · 3 chambres · 97 m² · 184 m² de terrain Meudon (92190) Version: 1.0.6 Immobil",
-   "url": "https://www.seloger.com/annonces/achat/maison/meudon-92/264744529.htm",
-   "surface": 97.0,
-   "rooms": 6,
-   "price": 721000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 2
-  },
-  {
-   "canonical_id": "sl_26IL1SU66G9G",
-   "aliases": [
-    "sl_26IL1SU66G9G"
-   ],
-   "fingerprint": "meudon|156|6",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "1 / 18 D 1 200 000 € Maison à vendre 6 pièces · 4 chambres · 155,5 m² · 444 m² de terrain Meudon (92190) Version: 1.0.6 ",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26IL1SU66G9G",
-   "surface": 155.5,
-   "rooms": 6,
-   "price": 1200000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 2
-  },
-  {
-   "canonical_id": "sl_26AWSUPYK63A",
-   "aliases": [
-    "278752363",
-    "sl_26AWSUPYK63A"
-   ],
-   "fingerprint": "chaville|146|8",
-   "commune": "chaville",
-   "quartier": "Louvois-Anatole France, Chaville",
-   "title": "1 / 16 F 985 000 € Maison à vendre 8 pièces · 3 chambres · 146 m² · 494 m² de terrain Louvois-Anatole France, Chaville (",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26AWSUPYK63A",
-   "surface": 146.0,
-   "rooms": 8,
-   "price": 985000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 2
-  },
-  {
-   "canonical_id": "sl_268BDU97WBLH",
-   "aliases": [
-    "sl_268BDU97WBLH"
-   ],
-   "fingerprint": "viroflay|100|4",
-   "commune": "viroflay",
-   "quartier": "Viroflay",
-   "title": "1 / 20 D 720 000 € Maison à vendre 4 pièces · 3 chambres · 99,7 m² Viroflay (78220) Version: 1.0.6 Triplex de charme – e",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/268BDU97WBLH",
-   "surface": 99.7,
-   "rooms": 4,
-   "price": 720000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-10",
-   "misses": 2
   },
   {
    "canonical_id": "278734167",
@@ -6718,26 +6572,6 @@
    "retired_on": "2026-11-01"
   },
   {
-   "canonical_id": "273240791",
-   "aliases": [
-    "273240791"
-   ],
-   "fingerprint": "meudon|300|15",
-   "commune": "meudon",
-   "quartier": "Bas Meudon, Meudon",
-   "title": "Keller Williams Rive Gauche vous propose en exclusivité cette magnifique meulière familiale datant de 1880, complètement",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47017/273240791/#",
-   "surface": 300.0,
-   "rooms": 15,
-   "price": 1900000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-10-28",
-   "retired_on": "2026-11-04"
-  },
-  {
    "canonical_id": "272652095",
    "aliases": [
     "272652095"
@@ -7353,26 +7187,6 @@
    "retired_on": "2026-11-16"
   },
   {
-   "canonical_id": "sl_26AMXGTTKIEW",
-   "aliases": [
-    "sl_26AMXGTTKIEW"
-   ],
-   "fingerprint": "chaville|134|6",
-   "commune": "chaville",
-   "quartier": "Les Petits Bois, Chaville",
-   "title": "1 / 12 Nouveau E 750 000 € Maison à vendre 6 pièces · 4 chambres · 133,6 m² · 288 m² de terrain Les Petits Bois, Chavill",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26AMXGTTKIEW",
-   "surface": 133.6,
-   "rooms": 6,
-   "price": 750000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-07",
-   "retired_on": "2026-11-16"
-  },
-  {
    "canonical_id": "agence_principale_sevres_61671027",
    "aliases": [
     "agence_principale_sevres_60800628",
@@ -7395,10 +7209,170 @@
    "first_seen_estimated": false,
    "last_seen": "2026-11-07",
    "retired_on": "2026-11-16"
+  },
+  {
+   "canonical_id": "261141129",
+   "aliases": [
+    "261141129"
+   ],
+   "fingerprint": "chaville|310|8",
+   "commune": "chaville",
+   "quartier": "Les Petits Bois, Chaville",
+   "title": "UN CHARME FOU POUR CETTE GRANDE MAISON MODERNE ET RARE DANS SES VOLUMES ET CONCEPTION. Située dans un secteur très prisé",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/261141129/#",
+   "surface": 310.0,
+   "rooms": 8,
+   "price": 1300000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
+  },
+  {
+   "canonical_id": "285581221",
+   "aliases": [
+    "274124335",
+    "275204623",
+    "275208365",
+    "275501899",
+    "275611365",
+    "276178359",
+    "276178363",
+    "278290425",
+    "278290429",
+    "278724023",
+    "279188037",
+    "279524299",
+    "279524301",
+    "279646489",
+    "279948851",
+    "280390727",
+    "280563521",
+    "280854981",
+    "280868815",
+    "281713049",
+    "281983479",
+    "282306543",
+    "282537739",
+    "283017135",
+    "283682963",
+    "283682967",
+    "283969085",
+    "285581221",
+    "285581223",
+    "aetm_60937806",
+    "sl_266YFX9ZWN91",
+    "sl_26Z5E626BCGJ"
+   ],
+   "fingerprint": "sevres|190|6",
+   "commune": "sevres",
+   "quartier": "Bruyères-Acacias-Fonceaux, Sèvres",
+   "title": "Sèvres Rive Gauche – Maison familiale de 190 m² avec jardin, stationnement et borne de recharge électrique. L'agence Sai",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47088/285581221/",
+   "surface": 190.08,
+   "rooms": 6,
+   "price": 1150000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-07-18",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
+  },
+  {
+   "canonical_id": "sl_26VYQN67DWZZ",
+   "aliases": [
+    "272266513",
+    "278382549",
+    "agence_principale_sevres_60816496",
+    "agence_principale_sevres_61446566",
+    "agence_principale_sevres_61547954",
+    "agence_principale_sevres_61562220",
+    "agence_principale_sevres_61702523",
+    "sl_26BBDKBNG4G2",
+    "sl_26VYQN67DWZZ"
+   ],
+   "fingerprint": "sevres|115|6",
+   "commune": "sevres",
+   "quartier": "Bruyères-Acacias-Fonceaux, Sèvres",
+   "title": "1 / 13 G 745 000 € Maison à vendre 6 pièces · 4 chambres · 115 m² · 406 m² de terrain Bruyères-Acacias-Fonceaux, Sèvres ",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/sevres-92310/26VYQN67DWZZ",
+   "surface": 115.0,
+   "rooms": 6,
+   "price": 745000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-14",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
+  },
+  {
+   "canonical_id": "264744529",
+   "aliases": [
+    "264744529"
+   ],
+   "fingerprint": "meudon|97|6",
+   "commune": "meudon",
+   "quartier": "Meudon",
+   "title": "1 / 12 721 000 € Maison à vendre 6 pièces · 3 chambres · 97 m² · 184 m² de terrain Meudon (92190) Version: 1.0.6 Immobil",
+   "url": "https://www.seloger.com/annonces/achat/maison/meudon-92/264744529.htm",
+   "surface": 97.0,
+   "rooms": 6,
+   "price": 721000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
+  },
+  {
+   "canonical_id": "sl_26AWSUPYK63A",
+   "aliases": [
+    "278752363",
+    "sl_26AWSUPYK63A"
+   ],
+   "fingerprint": "chaville|146|8",
+   "commune": "chaville",
+   "quartier": "Louvois-Anatole France, Chaville",
+   "title": "1 / 16 F 985 000 € Maison à vendre 8 pièces · 3 chambres · 146 m² · 494 m² de terrain Louvois-Anatole France, Chaville (",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/26AWSUPYK63A",
+   "surface": 146.0,
+   "rooms": 8,
+   "price": 985000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
+  },
+  {
+   "canonical_id": "sl_268BDU97WBLH",
+   "aliases": [
+    "sl_268BDU97WBLH"
+   ],
+   "fingerprint": "viroflay|100|4",
+   "commune": "viroflay",
+   "quartier": "Viroflay",
+   "title": "1 / 20 D 720 000 € Maison à vendre 4 pièces · 3 chambres · 99,7 m² Viroflay (78220) Version: 1.0.6 Triplex de charme – e",
+   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/268BDU97WBLH",
+   "surface": 99.7,
+   "rooms": 4,
+   "price": 720000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-10",
+   "retired_on": "2026-11-19"
   }
  ],
  "frozen": {
-  "versailles": 22
+  "versailles": 23
  },
  "frozen_sources": {}
 }
