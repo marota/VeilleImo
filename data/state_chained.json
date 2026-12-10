@@ -1,7 +1,28 @@
 {
  "schema": "chained-properties-v2",
- "updated_at": "2026-11-28T15:51:18.172894",
+ "updated_at": "2026-12-10T23:37:19.180198",
  "properties": [
+  {
+   "canonical_id": "286461079",
+   "aliases": [
+    "270612203",
+    "286461079"
+   ],
+   "fingerprint": "sevres|154|7",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "Dans le quartier résidentiel « Brancas » à Sèvres, à proximité immédiate des écoles internationales, une jolie maison fa",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/286461079/#",
+   "surface": 153.88,
+   "rooms": 7,
+   "price": 1300000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-05-26",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
   {
    "canonical_id": "279178817",
    "aliases": [
@@ -26,52 +47,33 @@
    "surface": 100.0,
    "rooms": 5,
    "price": 950000,
-   "n_mandats": 2,
-   "agency": "",
+   "n_mandats": 3,
+   "agency": "Agence Principale Sèvres",
    "first_seen": "2025-09-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
-   "canonical_id": "263225955",
+   "canonical_id": "287884305",
    "aliases": [
-    "263225955"
+    "278750789",
+    "279754475",
+    "287884305"
    ],
-   "fingerprint": "sevres|200|8",
+   "fingerprint": "sevres|187|6",
    "commune": "sevres",
    "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Au sein du quartier Brancas, adossée au parc de Saint-Cloud et à proximité des commodités urbaines (commerces, transport",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/263225955/#",
-   "surface": 200.0,
-   "rooms": 8,
-   "price": 1590000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-03-01",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "282554249",
-   "aliases": [
-    "280449765",
-    "282554249"
-   ],
-   "fingerprint": "sevres|130|6",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE - Sur la Rive droite de Sèvres, à proximité de la gare Sèvres-Ville-d'Avray (ligne L) et d",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/282554249/#",
-   "surface": 130.0,
+   "title": "Magnifique maison en pierre meulière typique du bassin Parisien revisitée par sa propriétaire comme un cottage Anglais a",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/287884305/#",
+   "surface": 187.0,
    "rooms": 6,
-   "price": 965000,
+   "price": 1490000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-09-25",
+   "first_seen": "2026-09-04",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -91,7 +93,7 @@
    "agency": "",
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -112,28 +114,27 @@
    "agency": "",
    "first_seen": "2026-05-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
-   "canonical_id": "279317673",
+   "canonical_id": "263225955",
    "aliases": [
-    "279317673",
-    "280149093"
+    "263225955"
    ],
-   "fingerprint": "sevres|228|8",
+   "fingerprint": "sevres|200|8",
    "commune": "sevres",
    "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Claire Michel vous propose ce bien : Dressée au centre d'un ravissant jardin, cette très jolie maison familiale, de 228 ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/279317673/#",
-   "surface": 228.0,
+   "title": "Au sein du quartier Brancas, adossée au parc de Saint-Cloud et à proximité des commodités urbaines (commerces, transport",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/263225955/#",
+   "surface": 200.0,
    "rooms": 8,
-   "price": 1650000,
+   "price": 1590000,
    "n_mandats": 1,
    "agency": "",
-   "first_seen": "2026-09-10",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "first_seen": "2026-03-01",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -157,11 +158,11 @@
    "surface": 170.0,
    "rooms": 7,
    "price": 1350000,
-   "n_mandats": 3,
+   "n_mandats": 2,
    "agency": "",
    "first_seen": "2026-04-16",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -181,30 +182,54 @@
    "agency": "",
    "first_seen": "2026-09-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
-   "canonical_id": "280663601",
+   "canonical_id": "288437875",
+   "aliases": [
+    "264640331",
+    "277733511",
+    "288437875"
+   ],
+   "fingerprint": "sevres|560|8",
+   "commune": "sevres",
+   "quartier": "Europe-Pierre Midrin, Sèvres",
+   "title": "Située dans un quartier recherché à moins de 15 minutes de Paris, cette villa d'exception vous offre un cadre de vie lux",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47093/288437875/#",
+   "surface": 560.0,
+   "rooms": 8,
+   "price": 5000000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "289820749",
    "aliases": [
     "275190649",
     "280663601",
+    "289820749",
     "aetm_61062753",
-    "aetm_61558796"
+    "aetm_61558796",
+    "aetm_61860322"
    ],
    "fingerprint": "sevres|215|7",
    "commune": "sevres",
    "quartier": "Sèvres",
    "title": "Sèvres, en limite de Meudon Bellevue, dans un écrin de verdure, maison familiale en parfait état de 215m² habitables env",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38337/280663601/#",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38337/289820749/#",
    "surface": 215.0,
    "rooms": 7,
-   "price": 1345000,
-   "n_mandats": 1,
-   "agency": "",
+   "price": 1250000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-07-18",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -228,7 +253,7 @@
    "agency": "",
    "first_seen": "2026-03-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -248,7 +273,7 @@
    "agency": "",
    "first_seen": "2026-05-02",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -269,7 +294,7 @@
    "agency": "",
    "first_seen": "2026-11-07",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -289,7 +314,7 @@
    "agency": "",
    "first_seen": "2026-10-10",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
   },
   {
@@ -311,8 +336,2072 @@
    "agency": "",
    "first_seen": "2026-01-10",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "misses": 0
+  },
+  {
+   "canonical_id": "254793401",
+   "aliases": [
+    "254793401",
+    "289599289"
+   ],
+   "fingerprint": "sevres|143|6",
+   "commune": "sevres",
+   "quartier": "Monesse-Croix Bosset, Sèvres",
+   "title": "Située sur les coteaux recherchés de Sèvres, au calme d'un environnement résidentiel, cette villa contemporaine neuve of",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47096/254793401/#",
+   "surface": 143.0,
+   "rooms": 6,
+   "price": 1450000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2025-11-24",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "259216945",
+   "aliases": [
+    "259216945"
+   ],
+   "fingerprint": "ville-d'avray|382|8",
+   "commune": "ville-d'avray",
+   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
+   "title": "Ville-d'Avray. Située dans un secteur résidentiel recherché, à proximité immédiate du parc de Saint-Cloud et d'établisse",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/259216945/#",
+   "surface": 382.0,
+   "rooms": 8,
+   "price": 2150000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-14",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286047035",
+   "aliases": [
+    "275533063",
+    "280830403",
+    "286047035",
+    "aetm_61656217"
+   ],
+   "fingerprint": "ville-d'avray|170|7",
+   "commune": "ville-d'avray",
+   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
+   "title": "Au calme, tout en bénéficiant d'une situation privilégiée à proximité immédiate du centre-ville, cette élégante demeure ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/286047035/#",
+   "surface": 170.0,
+   "rooms": 7,
+   "price": 1280000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-08-01",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286020161",
+   "aliases": [
+    "286020161",
+    "agence_principale_sevres_61655700"
+   ],
+   "fingerprint": "ville-d'avray|200|6",
+   "commune": "ville-d'avray",
+   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
+   "title": "Nichée dans un quartier recherché de Ville-d'Avray, au calme et à proximité immédiate de toutes les commodités, cette él",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/286020161/#",
+   "surface": 200.0,
+   "rooms": 6,
+   "price": 1280000,
+   "n_mandats": 2,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-11-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279383415",
+   "aliases": [
+    "259865199",
+    "275737277",
+    "279383415",
+    "279434193",
+    "279809237",
+    "280509193",
+    "282576405",
+    "283890263",
+    "284240281",
+    "aetm_59853933"
+   ],
+   "fingerprint": "ville-d'avray|250|10",
+   "commune": "ville-d'avray",
+   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
+   "title": "RARE - Dans le très recherché triangle d'or de Ville-d'Avray, à la limite de Sèvres (rive droite), cette maison bénéfici",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/279383415/#",
+   "surface": 250.0,
+   "rooms": 10,
+   "price": 1750000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-22",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281550089",
+   "aliases": [
+    "281550089",
+    "281619759"
+   ],
+   "fingerprint": "saint-cloud|317|8",
+   "commune": "saint-cloud",
+   "quartier": "Centre, Saint-Cloud",
+   "title": "En Exclusivité - À l'abri des regards, au coeur d'un environnement résidentiel recherché de Saint-Cloud, ce loft familia",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/281550089/#",
+   "surface": 317.0,
+   "rooms": 8,
+   "price": 1795000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278781575",
+   "aliases": [
+    "278781575"
+   ],
+   "fingerprint": "saint-cloud|258|10",
+   "commune": "saint-cloud",
+   "quartier": "Centre, Saint-Cloud",
+   "title": "Située dans une allée privée et sécurisée d'un des quartiers les plus prisé de Saint-Cloud, à proximité des commerces et",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/278781575/#",
+   "surface": 258.0,
+   "rooms": 10,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280960901",
+   "aliases": [
+    "278967763",
+    "279486597",
+    "280960901"
+   ],
+   "fingerprint": "sevres|132|4",
+   "commune": "sevres",
+   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
+   "title": "Nichée dans un quartier résidentiel calme et recherché, à proximité immédiate de la forêt, cette élégante maison des ann",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47090/280960901/#",
+   "surface": 132.0,
+   "rooms": 4,
+   "price": 1190000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "287173727",
+   "aliases": [
+    "278671965",
+    "287173727",
+    "agence_principale_sevres_60807699",
+    "agence_principale_sevres_61454238",
+    "agence_principale_sevres_61703030",
+    "agence_principale_sevres_61776247"
+   ],
+   "fingerprint": "sevres|235|12",
+   "commune": "sevres",
+   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
+   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE - SÈVRES RIVE GAUCHE | DEMEURE DE CARACTÈRE À proximité de Meudon, au coeur d'un quartier ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47090/287173727/#",
+   "surface": 235.0,
+   "rooms": 12,
+   "price": 1270000,
+   "n_mandats": 2,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-07-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286100661",
+   "aliases": [
+    "273905405",
+    "278385031",
+    "280130479",
+    "280986205",
+    "283853279",
+    "286100661",
+    "agence_principale_sevres_60919033",
+    "agence_principale_sevres_61446618"
+   ],
+   "fingerprint": "sevres|140|8",
+   "commune": "sevres",
+   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
+   "title": "SÈVRES RIVE GAUCHE Au coeur d'un secteur résidentiel particulièrement recherché de la Rive Gauche de Sèvres, à l'abri de",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47090/286100661/#",
+   "surface": 140.0,
+   "rooms": 8,
+   "price": 795000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "289787685",
+   "aliases": [
+    "272624927",
+    "280830395",
+    "282490145",
+    "283047019",
+    "289787685"
+   ],
+   "fingerprint": "ville-d'avray|329|10",
+   "commune": "ville-d'avray",
+   "quartier": "Ville-d'Avray",
+   "title": "Au cœur de Ville-d'Avray, maison de caractère fin du XIXe siècle de 350 m² sur un terrain clos et arboré de 1 585 m², ex",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/289787685/#",
+   "surface": 328.59,
+   "rooms": 10,
+   "price": 2700000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-18",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "258275613",
+   "aliases": [
+    "258275613"
+   ],
+   "fingerprint": "ville-d'avray|285|8",
+   "commune": "ville-d'avray",
+   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
+   "title": "Cette superbe demeure de 1860, édifiée sur une belle parcelle de 1060 m², idéalement orientée au sud, a été rénovée réce",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/258275613/#",
+   "surface": 285.0,
+   "rooms": 8,
+   "price": 2500000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-03",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286999359",
+   "aliases": [
+    "286999359"
+   ],
+   "fingerprint": "ville-d'avray|237|7",
+   "commune": "ville-d'avray",
+   "quartier": "Thierry-Saint Cloud, Ville-d'Avray",
+   "title": "VILLE D'AVRAY (92) - DEMEURE D'EXCEPTION - 237 m² - JARDIN ARBORE de 555m² - CALME ABSOLU - Efficity et Adeline Bertholo",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47124/286999359/#",
+   "surface": 237.41,
+   "rooms": 7,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285508887",
+   "aliases": [
+    "285508887"
+   ],
+   "fingerprint": "ville-d'avray|174|6",
+   "commune": "ville-d'avray",
+   "quartier": "Thierry-Saint Cloud, Ville-d'Avray",
+   "title": "VILLE D'AVRAY (92) - ELEGANTE DEMEURE - 174m² - TERRASSE - JARDIN de 375m² - BEAUX VOLUMES - CALME ABSOLU - Dans un écri",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47124/285508887/#",
+   "surface": 174.0,
+   "rooms": 6,
+   "price": 1430000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283945633",
+   "aliases": [
+    "281766687",
+    "283945633"
+   ],
+   "fingerprint": "ville-d'avray|272|9",
+   "commune": "ville-d'avray",
+   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
+   "title": "Exclusivité - Ville-d'Avray - Demeure familiale avec piscine nichée dans la verdure Emplacement exceptionnel en secteur ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/283945633/#",
+   "surface": 272.0,
+   "rooms": 9,
+   "price": 2480000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "277700419",
+   "aliases": [
+    "277700419"
+   ],
+   "fingerprint": "ville-d'avray|356|14",
+   "commune": "ville-d'avray",
+   "quartier": "Centre-La Prairie, Ville-d'Avray",
+   "title": "À proximité immédiate de Saint-Cloud et de Sèvres, Engel & Völkers vous présente cette propriété de 908 m² offre une con",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47123/277700419/#",
+   "surface": 356.22,
+   "rooms": 14,
+   "price": 2390000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283458039",
+   "aliases": [
+    "283458039",
+    "283467921"
+   ],
+   "fingerprint": "ville-d'avray|355|10",
+   "commune": "ville-d'avray",
+   "quartier": "Ville-d'Avray",
+   "title": "Une maison de maîtres de 240 m² et son pavillon de 115 m², réunis autour d'une cour et d'un jardin sur 938 m² de terrain",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/283458039/#",
+   "surface": 355.0,
+   "rooms": 10,
+   "price": 2390000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-10-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279921133",
+   "aliases": [
+    "271723207",
+    "279921133",
+    "284007177"
+   ],
+   "fingerprint": "ville-d'avray|260|10",
+   "commune": "ville-d'avray",
+   "quartier": "Ville-d'Avray",
+   "title": "Immobilier.notaires® et l'office notarial SELAS 137 Notaires vous proposent : Maison / villa à vendre - VILLE D AVRAY (9",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/279921133/#",
+   "surface": 260.0,
+   "rooms": 10,
+   "price": 1800000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-08",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280129755",
+   "aliases": [
+    "270136843",
+    "271923209",
+    "280129755",
+    "sl_262MBUEYYJQ2"
+   ],
+   "fingerprint": "chaville|140|7",
+   "commune": "chaville",
+   "quartier": "Les Petits Bois, Chaville",
+   "title": "COUP DE COEUR DE L'AGENCE Cette charmante maison décorée avec goût est nichée dans un coin privilégié de verdure, au cal",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/280129755/#",
+   "surface": 140.3,
+   "rooms": 7,
+   "price": 1076000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-05-20",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286311507",
+   "aliases": [
+    "275351855",
+    "276613897",
+    "277296491",
+    "278052869",
+    "279531541",
+    "279622463",
+    "280385365",
+    "280641071",
+    "280966127",
+    "281445657",
+    "281749579",
+    "282124465",
+    "282899967",
+    "286311507"
+   ],
+   "fingerprint": "chaville|207|5",
+   "commune": "chaville",
+   "quartier": "Les Petits Bois, Chaville",
+   "title": "MAISON MEULIÈRE AVEC JARDIN - CHAVILLE Moriss Immobilier vous présente cette magnifique maison meulière de 177 m², au fo",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/286311507/#",
+   "surface": 207.0,
+   "rooms": 5,
+   "price": 1199000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-20",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "282322249",
+   "aliases": [
+    "282322249"
+   ],
+   "fingerprint": "sevres|380|9",
+   "commune": "sevres",
+   "quartier": "Monesse-Croix Bosset, Sèvres",
+   "title": "Nichée dans un écrin de verdure de 1 500m². cette somptueuse villa en pierre meulière à tourelle, d’une superficie de 43",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47096/282322249/#",
+   "surface": 380.0,
+   "rooms": 9,
+   "price": 2280000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "289111401",
+   "aliases": [
+    "283323849",
+    "289111401"
+   ],
+   "fingerprint": "marnes-la-coquette|330|9",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "À quelques pas du parc de Saint-Cloud et de la forêt domaniale de Fausses-Reposes, en retrait d'une allée, cette maison ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/289111401/#",
+   "surface": 330.0,
+   "rooms": 9,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288761985",
+   "aliases": [
+    "287022171",
+    "288761985"
+   ],
+   "fingerprint": "marnes-la-coquette|185|7",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Située à quatre minutes à pied de la gare de Vaucresson et à proximité des commerces, cette maison des années 30 de 200 ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/288761985/#",
+   "surface": 184.95,
+   "rooms": 7,
+   "price": 1200000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279698733",
+   "aliases": [
+    "279698733"
+   ],
+   "fingerprint": "marnes-la-coquette|234|8",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "EXCLUSIVITÉ - À l'abri des regards, au sein du très recherché Domaine de la Marche à Marnes-la-Coquette, cette maison fa",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279698733/#",
+   "surface": 233.89,
+   "rooms": 8,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281008951",
+   "aliases": [
+    "250870801",
+    "273272755",
+    "278747397",
+    "280830389",
+    "281008951",
+    "281980119",
+    "282490129",
+    "286637975"
+   ],
+   "fingerprint": "marnes-la-coquette|140|5",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Marne-la-Coquette, au coeur du très recherché Square Pasteur, ravissante maison du XIX siècle de 140 m2 pleine de charme",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/281008951/#",
+   "surface": 140.0,
+   "rooms": 5,
+   "price": 995000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "273427315",
+   "aliases": [
+    "273427315",
+    "273433125"
+   ],
+   "fingerprint": "marnes-la-coquette|283|8",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Une demeure d'exception au cœur d'un écrin de verdure Nichée dans une allée privative, à Marnes-la-Coquette, cette éléga",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/273427315/#",
+   "surface": 283.0,
+   "rooms": 8,
+   "price": 1250000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "270698719",
+   "aliases": [
+    "270698719"
+   ],
+   "fingerprint": "marnes-la-coquette|215|8",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "92430 MARNES-LA-COQUETTE - LIMITE VAUCRESSON - MAISON FAMILIALE RECENTE DE 215 M² - 6 CHAMBRES - JARDIN SANS VIS-À-VIS -",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/270698719/#",
+   "surface": 215.0,
+   "rooms": 8,
+   "price": 1390000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "287908635",
+   "aliases": [
+    "287908635"
+   ],
+   "fingerprint": "marnes-la-coquette|195|6",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Katz Immobilier vous propose cette élégante maison familiale de 195m2 au sol , dont 135m2 loi carrez, 6 pièces répartie ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/287908635/#",
+   "surface": 195.0,
+   "rooms": 6,
+   "price": 930000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284534031",
+   "aliases": [
+    "284534031"
+   ],
+   "fingerprint": "marnes-la-coquette|330|11",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Sur les hauteurs du bourg de Marnes-la-Coquette, au calme et à l'abri des regards, propriété de 380 m² édifiée sur une p",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/284534031/#",
+   "surface": 330.0,
+   "rooms": 11,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280371113",
+   "aliases": [
+    "280371113"
+   ],
+   "fingerprint": "marnes-la-coquette|292|7",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Au cœur de Marnes-la-Coquette, entre le parc de Saint-Cloud et la forêt de Fausses-Reposes, cette maison de type Mansart",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/280371113/#",
+   "surface": 292.0,
+   "rooms": 7,
+   "price": null,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "240090777",
+   "aliases": [
+    "240090777"
+   ],
+   "fingerprint": "marnes-la-coquette|146|7",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Bel emplacement pour cette jolie villa ancienne de 146 m² (155 m² utiles) agrandie et bénéficiant d'une distribution con",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/240090777/#",
+   "surface": 146.0,
+   "rooms": 7,
+   "price": 1050000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "275059587",
+   "aliases": [
+    "265995427",
+    "274779239",
+    "275059587",
+    "275299199",
+    "279968881",
+    "281401063",
+    "281748055",
+    "282349947",
+    "282354389",
+    "286310429",
+    "sl_262Y3X8QVDVR",
+    "sl_26CU3T395ISW",
+    "sl_26F8LJ8F2Q6Q",
+    "sl_26FMSQNCSNVN",
+    "sl_26SRA6DRR5FI"
+   ],
+   "fingerprint": "viroflay|150|0",
+   "commune": "viroflay",
+   "quartier": "Les Aulnettes, Viroflay",
+   "title": "Votre consultant Barnes à Versailles - Damien Portail - vous propose en exclusivité une opportunité très rare à Viroflay",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/275059587/#",
+   "surface": 150.0,
+   "rooms": null,
+   "price": 1190000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-07-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280449049",
+   "aliases": [
+    "280449049",
+    "sl_268F5973Q8CH",
+    "sl_26CXR9YWBJPI",
+    "sl_26GSWVU3NN7D",
+    "sl_26LSJ2JX9XQD"
+   ],
+   "fingerprint": "viroflay|186|9",
+   "commune": "viroflay",
+   "quartier": "Les Aulnettes, Viroflay",
+   "title": "Située sur Viroflay Rive Droite, maison d'architecte, où vous apprécierez un séjour avec poêle et une belle hauteur sous",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/280449049/#",
+   "surface": 186.0,
+   "rooms": 9,
+   "price": 1040000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "259061817",
+   "aliases": [
+    "259061817"
+   ],
+   "fingerprint": "viroflay|364|16",
+   "commune": "viroflay",
+   "quartier": "Les Aulnettes, Viroflay",
+   "title": "Sous promesse. Exclusivité. Votre consultant BARNES - Damien Portail - a le privilège de vous présenter cette incroyable",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/259061817/#",
+   "surface": 364.0,
+   "rooms": 16,
+   "price": 1995000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-12",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278148301",
+   "aliases": [
+    "275232481",
+    "278148301"
+   ],
+   "fingerprint": "chaville|104|5",
+   "commune": "chaville",
+   "quartier": "Monesse-Roger Salendro, Chaville",
+   "title": "À la limite de Chaville et Sèvres, à 3 minutes à pied des commerces du centre-ville et environ 15 minutes à pied de la g",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46916/278148301/#",
+   "surface": 104.0,
+   "rooms": 5,
+   "price": 829500,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "268315697",
+   "aliases": [
+    "268315697"
+   ],
+   "fingerprint": "meudon|211|8",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Édifiée sur un agréable terrain paysager de 523 m², cette belle maison ancienne de 211 m² a été entièrement rénovée. Le ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/268315697/#",
+   "surface": 211.0,
+   "rooms": 8,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-04-29",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288620263",
+   "aliases": [
+    "288620263"
+   ],
+   "fingerprint": "meudon|274|9",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Au cœur d’un environnement résidentiel recherché, apprécié pour son calme et sa proximité des écoles et des transports, ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/288620263/#",
+   "surface": 274.43,
+   "rooms": 9,
+   "price": 2500000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-12-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281639821",
+   "aliases": [
+    "251593851",
+    "251595575",
+    "281639821",
+    "281645309",
+    "285190127"
+   ],
+   "fingerprint": "meudon|256|11",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "Située dans le très recherché quartier du Val à Meudon, à mi-chemin entre Meudon Val-Fleury et Meudon Centre, cette supe",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/281639821/#",
+   "surface": 256.12,
+   "rooms": 11,
+   "price": 1480000,
+   "n_mandats": 3,
+   "agency": "",
+   "first_seen": "2025-10-18",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286901305",
+   "aliases": [
+    "286901305"
+   ],
+   "fingerprint": "meudon|137|5",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Au cœur de Meudon, à proximité immédiate des commerces, des écoles et des transports, cette élégante maison de style meu",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/286901305/#",
+   "surface": 137.05,
+   "rooms": 5,
+   "price": 1190000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278324395",
+   "aliases": [
+    "278324395"
+   ],
+   "fingerprint": "meudon|244|10",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Nichée sur les hauteurs de l’Observatoire de Meudon, cette somptueuse maison de maître du XIXème siècle bénéficie d’une ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/278324395/#",
+   "surface": 243.61,
+   "rooms": 10,
+   "price": 2300000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "268315701",
+   "aliases": [
+    "268315701"
+   ],
+   "fingerprint": "meudon|160|7",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Edifiée sur un terrain paysager de 445 m², cette belle maison ancienne d'une surface habitable de 160 m² a été entièreme",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/268315701/#",
+   "surface": 160.0,
+   "rooms": 7,
+   "price": 1350000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-04-29",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "269646231",
+   "aliases": [
+    "269646231"
+   ],
+   "fingerprint": "meudon|480|8",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "À l'abri des regards, dans une rue calme et résidentielle de Meudon Val-Fleury, cet ensemble immobilier singulier dévelo",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/269646231/#",
+   "surface": 480.0,
+   "rooms": 8,
+   "price": 2490000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-05-15",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "287931023",
+   "aliases": [
+    "282049515",
+    "282919521",
+    "284769657",
+    "285584881",
+    "286518549",
+    "287426979",
+    "287931023"
+   ],
+   "fingerprint": "meudon|182|8",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Secteur Jean Jaurès - À 300 mètres de la gare de Val Fleury et de ses commerces, belle maison des années 1940 édifiée su",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/287931023/#",
+   "surface": 182.0,
+   "rooms": 8,
+   "price": 1235000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "287775503",
+   "aliases": [
+    "287775503",
+    "sl_26ZNACQJD48F"
+   ],
+   "fingerprint": "meudon|130|6",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "Rive Ouest vous propose une charmante meulière familiale de 1913 et agrandie en 1996 ayant obtenue un DPE C. Située dans",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/287775503/#",
+   "surface": 130.0,
+   "rooms": 6,
+   "price": 1100000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285980625",
+   "aliases": [
+    "279475811",
+    "285980625"
+   ],
+   "fingerprint": "meudon|250|7",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "À l'abri des regards, derrière une entrée discrète, cette élégante maison des années 1930, entièrement rénovée et agrand",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/285980625/#",
+   "surface": 250.0,
+   "rooms": 7,
+   "price": 1850000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285072111",
+   "aliases": [
+    "285072111"
+   ],
+   "fingerprint": "meudon|366|14",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Avenue du Château- Sur une parcelle de 1763 m2 parfaitement au calme et sans vis-à-vis, énorme potentiel pour cette mais",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/285072111/#",
+   "surface": 366.0,
+   "rooms": 14,
+   "price": 1950000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284638633",
+   "aliases": [
+    "284638633"
+   ],
+   "fingerprint": "meudon|116|5",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "MEUDON VAL FLEURY Située dans le secteur recherché de Meudon Val Fleury, cette maison des années 1930 a fait l'objet d'u",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/284638633/#",
+   "surface": 116.0,
+   "rooms": 5,
+   "price": 949000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284079409",
+   "aliases": [
+    "284079409",
+    "aetm_61688461"
+   ],
+   "fingerprint": "meudon|215|8",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "RARE - Cette maison d'environ 215m² sur un terrain de 445m² et entièrement réhabilitée a su garder son âme ! Très belle ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/284079409/#",
+   "surface": 215.0,
+   "rooms": 8,
+   "price": 1650000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "284079417",
+   "aliases": [
+    "284079417",
+    "aetm_61688462"
+   ],
+   "fingerprint": "meudon|170|8",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "RARE - Cette maison d'environ 170m² sur un terrain de 523m² entièrement réhabilitée a su garder son âme et un cachet ind",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/284079417/#",
+   "surface": 170.0,
+   "rooms": 8,
+   "price": 1350000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-31",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283349367",
+   "aliases": [
+    "266075393",
+    "283349367",
+    "sl_26J217ML6KG6",
+    "sl_26VKRJB8HZL9"
+   ],
+   "fingerprint": "meudon|193|6",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "À deux pas des commerces et des transports de Meudon Val Fleury, cette maison prend place dans une ancienne longère de l",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/283349367/#",
+   "surface": 193.0,
+   "rooms": 6,
+   "price": 1095000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283170067",
+   "aliases": [
+    "252269633",
+    "274583123",
+    "283170067",
+    "sl_26I1JYNKM3YP",
+    "sl_26ZA246PES2J"
+   ],
+   "fingerprint": "meudon|140|6",
+   "commune": "meudon",
+   "quartier": "Val Fleury, Meudon",
+   "title": "VAL FLEURY À seulement 2 minutes à pied de la gare RER C et du parc Paumier, découvrez cette agréable maison familiale d",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/283170067/#",
+   "surface": 140.0,
+   "rooms": 6,
+   "price": 1200000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-11",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283027353",
+   "aliases": [
+    "283027353",
+    "aetm_61639328"
+   ],
+   "fingerprint": "meudon|210|7",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "Entre la place Stalingrad et le potager du Dauphin. Au calme, dans un quartier très recherché pour sa proximité avec les",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/283027353/#",
+   "surface": 210.0,
+   "rooms": 7,
+   "price": 1300000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "282932031",
+   "aliases": [
+    "282932031",
+    "aetm_61604873"
+   ],
+   "fingerprint": "meudon|240|7",
+   "commune": "meudon",
+   "quartier": "Le Centre, Meudon",
+   "title": "EXCLUSIVITE - Cette maison début du XX siècle, d'environ 230 m², séduit d'abord par son architecture et ses détails deve",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/282932031/#",
+   "surface": 240.0,
+   "rooms": 7,
+   "price": 1875000,
+   "n_mandats": 2,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-10-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285127289",
+   "aliases": [
+    "285127289"
+   ],
+   "fingerprint": "chaville|208|7",
+   "commune": "chaville",
+   "quartier": "Pavé des Gardes, Chaville",
+   "title": "À 15 km de Paris, face à l'étang d'Ursine et à la forêt de Meudon, cette maison familiale entièrement repensée offre un ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46920/285127289/",
+   "surface": 208.0,
+   "rooms": 7,
+   "price": 1490000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281645275",
+   "aliases": [
+    "270387453",
+    "270477905",
+    "271923183",
+    "280130295",
+    "281645275",
+    "283049451",
+    "sl_267JAYBMABN8",
+    "sl_26FYEFK98JJI",
+    "sl_26N4GC52VESK",
+    "sl_26R4T6YNK835"
+   ],
+   "fingerprint": "chaville|146|6",
+   "commune": "chaville",
+   "quartier": "Louvois-Anatole France, Chaville",
+   "title": "Dans le très recherché Domaine du Parc Fourchon, à la limite de Viroflay, cette élégante maison meulière bénéficie d'un ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/281645275/",
+   "surface": 146.0,
+   "rooms": 6,
+   "price": 995000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-05-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "265788053",
+   "aliases": [
+    "265788053"
+   ],
+   "fingerprint": "chaville|150|8",
+   "commune": "chaville",
+   "quartier": "Louvois-Anatole France, Chaville",
+   "title": "Domaine privé du Parc Fourchon — Élégante demeure début XX? rénovée Nichée au cœur du prestigieux domaine privé du Parc ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/265788053/",
+   "surface": 150.0,
+   "rooms": 8,
+   "price": 1180000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-03-31",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288405963",
+   "aliases": [
+    "278921967",
+    "288405963",
+    "sl_268MWC7K54A1"
+   ],
+   "fingerprint": "chaville|182|8",
+   "commune": "chaville",
+   "quartier": "Étang Saint Denis, Chaville",
+   "title": "À Chaville, au coeur du quartier résidentiel de Marivel et à proximité immédiate de la forêt, cette maison de caractère ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46918/288405963/",
+   "surface": 182.0,
+   "rooms": 8,
+   "price": 840000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285665915",
+   "aliases": [
+    "285665915"
+   ],
+   "fingerprint": "chaville|146|7",
+   "commune": "chaville",
+   "quartier": "Père Komitas, Chaville",
+   "title": "iad France - Bertrand Sextius vous propose: ** Une adresse privilégiée au cOEur de Chaville !! ** Idéalement située en p",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/285665915/",
+   "surface": 146.0,
+   "rooms": 7,
+   "price": 1046000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280452221",
+   "aliases": [
+    "270362135",
+    "271128619",
+    "274504929",
+    "274514695",
+    "275262967",
+    "275296571",
+    "280452221",
+    "sl_26J7BGKHKVI8",
+    "sl_26PTR9TVKXMP",
+    "sl_26RFHHVLD4DX",
+    "sl_26S3AWU212VZ"
+   ],
+   "fingerprint": "chaville|163|7",
+   "commune": "chaville",
+   "quartier": "Père Komitas, Chaville",
+   "title": "Au calme d'une impasse, à proximité immédiate de la forêt de Fausses Reposes, maison familiale 7 pièces comprenant 4 cha",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/280452221/",
+   "surface": 163.0,
+   "rooms": 7,
+   "price": 890000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279974783",
+   "aliases": [
+    "279974783",
+    "282522251",
+    "284403487",
+    "aetm_61640054",
+    "aetm_61696896",
+    "sl_26B5YW43LZ6B",
+    "sl_26LLRXWVXEPE"
+   ],
+   "fingerprint": "chaville|142|5",
+   "commune": "chaville",
+   "quartier": "Père Komitas, Chaville",
+   "title": "Coup de coeur de l'Agence - Au bout d'une impasse au calme, agréable Maison en bois construite en 2014 et re bardée (ver",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/279974783/",
+   "surface": 142.0,
+   "rooms": 5,
+   "price": 899000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-19",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279971401",
+   "aliases": [
+    "266078679",
+    "279971401",
+    "sl_26JUMWM8NFY3"
+   ],
+   "fingerprint": "chaville|190|8",
+   "commune": "chaville",
+   "quartier": "Étang de Brisemiche, Chaville",
+   "title": "Idéalement située, proche de la forêt et de toutes commodités (gare, écoles, commerces), cette vaste maison alliant mode",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46923/279971401/",
+   "surface": 190.0,
+   "rooms": 8,
+   "price": 1190000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-07-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "272296747",
+   "aliases": [
+    "272296747",
+    "sl_26UT18NS4P98"
+   ],
+   "fingerprint": "chaville|158|6",
+   "commune": "chaville",
+   "quartier": "Pavé des Gardes, Chaville",
+   "title": "EN EXCLUSIVITE -CHAVILLE Proche du Centre et des gares RG/RD -RER C Au calme d'une petite impasse pavillonnaire, à proxi",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46920/272296747/",
+   "surface": 157.92,
+   "rooms": 6,
+   "price": 990000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-14",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "285220525",
+   "aliases": [
+    "285220525"
+   ],
+   "fingerprint": "chaville|175|6",
+   "commune": "chaville",
+   "quartier": "Étang Saint Denis, Chaville",
+   "title": "Un lieu de vie singulier, entre esprit loft et douceur méditerranéenne Au cœur d'un quartier pavillonnaire paisible, à q",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46918/285220525/",
+   "surface": 175.0,
+   "rooms": 6,
+   "price": 936000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279597399",
+   "aliases": [
+    "278821949",
+    "279597399",
+    "agence_principale_sevres_61455950"
+   ],
+   "fingerprint": "chaville|180|7",
+   "commune": "chaville",
+   "quartier": "Chaville",
+   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE - À l'abri des regards, dans l'un des secteurs les plus recherchés de Chaville, à quelques",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38315/279597399/",
+   "surface": 180.0,
+   "rooms": 7,
+   "price": 1495000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-04",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281345295",
+   "aliases": [
+    "280757577",
+    "281345295",
+    "286310393"
+   ],
+   "fingerprint": "viroflay|135|5",
+   "commune": "viroflay",
+   "quartier": "La Ville Au Bois, Viroflay",
+   "title": "Cette charmante maison meulière de 125m² au sol est située dans une rue calme, à proximité immédiate du centre-ville, de",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45798/281345295/",
+   "surface": 135.0,
+   "rooms": 5,
+   "price": 1029600,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "269145095",
+   "aliases": [
+    "269145095",
+    "286589933"
+   ],
+   "fingerprint": "viroflay|213|6",
+   "commune": "viroflay",
+   "quartier": "Le Haras, Viroflay",
+   "title": "La Bastide Immobilière vous propose à la vente cette maison contemporaine de 2020, située au calme d'une rue résidentiel",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45800/269145095/",
+   "surface": 213.0,
+   "rooms": 6,
+   "price": 1250000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-05-09",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283274941",
+   "aliases": [
+    "281259763",
+    "283274941"
+   ],
+   "fingerprint": "velizy-villacoublay|140|8",
+   "commune": "velizy-villacoublay",
+   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
+   "title": "À la limite de Vélizy-Villacoublay et de Chaville, cette maison de ville familiale de 140 m² séduit par sa luminosité, s",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/283274941/",
+   "surface": 140.0,
+   "rooms": 8,
+   "price": 848000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280448391",
+   "aliases": [
+    "280448391"
+   ],
+   "fingerprint": "velizy-villacoublay|180|7",
+   "commune": "velizy-villacoublay",
+   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
+   "title": "Découvrez cette magnifique maison neuve, idéale pour une famille en quête de confort et de modernité, bénéficiant de 5 c",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/280448391/",
+   "surface": 180.0,
+   "rooms": 7,
+   "price": 1090000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "278074811",
+   "aliases": [
+    "258482007",
+    "273277233",
+    "278074811"
+   ],
+   "fingerprint": "velizy-villacoublay|175|6",
+   "commune": "velizy-villacoublay",
+   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
+   "title": "iad France - Sylvain Etievant vous propose: Maison familiale de 170 m² avec jardin paysagé et piscine. À proximité imméd",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/278074811/",
+   "surface": 175.0,
+   "rooms": 6,
+   "price": 849000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-01-06",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "276721479",
+   "aliases": [
+    "276721479",
+    "sl_26G9Z1Y2ETQ1"
+   ],
+   "fingerprint": "viroflay|196|8",
+   "commune": "viroflay",
+   "quartier": "Viroflay",
+   "title": "VIROFLAY (78220), GVI vous propose à la vente, quartier du Haras, une maison individuelle non mitoyenne des années 60, d",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-34158/276721479/",
+   "surface": 196.0,
+   "rooms": 8,
+   "price": 998000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-05",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286032895",
+   "aliases": [
+    "286032895"
+   ],
+   "fingerprint": "viroflay|213|8",
+   "commune": "viroflay",
+   "quartier": "Viroflay",
+   "title": "Découvrez cette maison individuelle conçue pour le bien-être au quotidien ! ESSA IMMOBILIER L'AGENCE DE VIROFLAY vous pr",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-34158/286032895/",
+   "surface": 212.92,
+   "rooms": 8,
+   "price": 1250000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "286310421",
+   "aliases": [
+    "272649319",
+    "276401765",
+    "276401767",
+    "286310421",
+    "286310469",
+    "sl_26DSRJMA6MKC",
+    "sl_26GZUKUI6WPI",
+    "sl_26P4ZI964V6D",
+    "sl_26X65156PUEF",
+    "sl_273838459"
+   ],
+   "fingerprint": "viroflay|116|5",
+   "commune": "viroflay",
+   "quartier": "Forêt, Viroflay",
+   "title": "TRIPLEX NEUF LIVRE EN SEPTEMBRE 2026 Découvrez ce bien contemporain de 116 m² situé à proximité des commerces et de la g",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45795/286310421/",
+   "surface": 116.0,
+   "rooms": 5,
+   "price": 911000,
+   "n_mandats": 2,
+   "agency": "",
+   "first_seen": "2026-06-18",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281802343",
+   "aliases": [
+    "281110027",
+    "281802343",
+    "282794359",
+    "sl_26A65EC8NXX8",
+    "sl_26AH5YFVWEXP"
+   ],
+   "fingerprint": "viroflay|127|6",
+   "commune": "viroflay",
+   "quartier": "Rive Gauche, Viroflay",
+   "title": "Maison familiale de 127 m² habitables (162 m² au sol) sur trois niveaux, au cœur de Viroflay. Ancienne grange en pierre ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281802343/",
+   "surface": 127.0,
+   "rooms": 6,
+   "price": 1196000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-01",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288204087",
+   "aliases": [
+    "288204087"
+   ],
+   "fingerprint": "sevres|200|7",
+   "commune": "sevres",
+   "quartier": "Bruyères-Postillons-Jaurès-Val Allard, Sèvres",
+   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE Cette maison contemporaine conjugue avec justesse élégance architecturale, confort absolu ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47089/288204087/",
+   "surface": 200.0,
+   "rooms": 7,
+   "price": 1450000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "280027141",
+   "aliases": [
+    "280027141"
+   ],
+   "fingerprint": "sevres|285|10",
+   "commune": "sevres",
+   "quartier": "Bruyères-Postillons-Jaurès-Val Allard, Sèvres",
+   "title": "Amateurs de lieux uniques et de belles surprises, cette propriété est faite pour vous ! Découvrez cet ensemble immobilie",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47089/280027141/",
+   "surface": 285.0,
+   "rooms": 10,
+   "price": 1560000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288984375",
+   "aliases": [
+    "288984375"
+   ],
+   "fingerprint": "viroflay|102|9",
+   "commune": "viroflay",
+   "quartier": "Rive Droite, Viroflay",
+   "title": "Viroflay Rive Droite, au sein d'une voie privée, une maison de 1932, typique des constructions du début du XX? siècle, e",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45796/288984375/",
+   "surface": 102.0,
+   "rooms": 9,
+   "price": 890000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-12-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "279965545",
+   "aliases": [
+    "262237097",
+    "270136255",
+    "273404183",
+    "279965545",
+    "280491077",
+    "sl_263WGPV8FVQN",
+    "sl_26AVWJNGWBNU",
+    "sl_26FIB5T6BQHQ",
+    "sl_26HP3F7SQ188",
+    "sl_26J1JBXETI39",
+    "sl_26J8JQ4VY8KK",
+    "sl_26KBJCLEHNSP",
+    "sl_26L1HU26R2PH",
+    "sl_26NTDNMRU9I6",
+    "sl_26W8EIJ8U5MD",
+    "sl_26X9H61THFRP"
+   ],
+   "fingerprint": "viroflay|140|7",
+   "commune": "viroflay",
+   "quartier": "Les Arcades, Viroflay",
+   "title": "Agréable maison familiale au coeur d'un quartier prisé entre gare et centre ville. Elle offre un double séjour avec une ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45799/279965545/",
+   "surface": 140.0,
+   "rooms": 7,
+   "price": 945000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-05-20",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "281755525",
+   "aliases": [
+    "280375569",
+    "281755525"
+   ],
+   "fingerprint": "viroflay|230|7",
+   "commune": "viroflay",
+   "quartier": "Rive Droite, Viroflay",
+   "title": "Exclusivité. Votre consultant spécialisé Barnes - Damien Portail - a le plaisir de vous présenter à la vente cette super",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45796/281755525/",
+   "surface": 230.0,
+   "rooms": 7,
+   "price": 1790000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "289798375",
+   "aliases": [
+    "283810885",
+    "284772757",
+    "285191025",
+    "285553609",
+    "286313283",
+    "286330097",
+    "286807065",
+    "287765273",
+    "289798375"
+   ],
+   "fingerprint": "versailles|149|5",
+   "commune": "versailles",
+   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
+   "title": "À Versailles, cette maison T5 de 149 m² affiche un DPE A. Son extérieur de 27,3 m² et son jardin de 259,7 m² constituent",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/289798375/",
+   "surface": 149.0,
+   "rooms": 5,
+   "price": 1540000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "283133629",
+   "aliases": [
+    "283133629"
+   ],
+   "fingerprint": "versailles|128|5",
+   "commune": "versailles",
+   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
+   "title": "À Versailles, dans le quartier recherché de Montreuil, cette maison individuelle de plain-pied offre un art de vivre rar",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/283133629/",
+   "surface": 127.5,
+   "rooms": 5,
+   "price": 1270000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-10-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "282426729",
+   "aliases": [
+    "273280367",
+    "282426729"
+   ],
+   "fingerprint": "versailles|151|5",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Située dans le quartier très recherché de Porchefontaine à Versailles, cette agréable maison baignée de lumière développ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282426729/",
+   "surface": 151.0,
+   "rooms": 5,
+   "price": 1210000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-22",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288692045",
+   "aliases": [
+    "275310819",
+    "288692045"
+   ],
+   "fingerprint": "versailles|107|6",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Votre consultant BARNES - Damien Portail - a le plaisir de vous présenter cette belle maison rénovée en base meulière en",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/288692045/",
+   "surface": 107.1,
+   "rooms": 6,
+   "price": 933000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-08-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "282782901",
+   "aliases": [
+    "282782901"
+   ],
+   "fingerprint": "versailles|228|9",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Dans le quartier résidentiel de Porchefontaine, cette maison en partie en meulière offre 147 m² habitables, 82 m² de sur",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282782901/",
+   "surface": 228.0,
+   "rooms": 9,
+   "price": 1290000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "257808697",
+   "aliases": [
+    "257808697",
+    "265849707"
+   ],
+   "fingerprint": "versailles|126|7",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "VERSAILLES Porchefontaine, à 3 minutes de sa place du marché et de ses commerces, très jolie meulière bien entretenue, d",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/257808697/",
+   "surface": 125.5,
+   "rooms": 7,
+   "price": 842000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-04-01",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "287726843",
+   "aliases": [
+    "287726843"
+   ],
+   "fingerprint": "versailles|152|6",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Votre agence immobilière FREDeLION vous présente cette maison individuelle de 152 m², avec un jardin de plus de 100 m², ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/287726843/",
+   "surface": 152.0,
+   "rooms": 6,
+   "price": 798000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-11-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "288939097",
+   "aliases": [
+    "288939097"
+   ],
+   "fingerprint": "versailles|180|8",
+   "commune": "versailles",
+   "quartier": "Chantiers-Prochefontaine, Versailles",
+   "title": "Versailles Porchefontaine maison ancienne 8 pièces 180 m² au sol avec jardin et box - Adresse très recherchée pour sa pr",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/288939097/",
+   "surface": 180.0,
+   "rooms": 8,
+   "price": 1185000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-12-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61711355",
+   "aliases": [
+    "aetm_61711355"
+   ],
+   "fingerprint": "sevres|290|8",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "SEVRES Rive Gauche Maison 8 pièces sur un terrain de 479 m2 290m² - 1 900 000 €",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61711355/maison-8-pieces-sur-un-terrain-de-479-m2.html",
+   "surface": 290.0,
+   "rooms": 8,
+   "price": 1900000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-12-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "aetm_61708302",
+   "aliases": [
+    "aetm_61708302"
+   ],
+   "fingerprint": "sevres|110|4",
+   "commune": "sevres",
+   "quartier": "Sèvres",
+   "title": "SEVRES Bruyères Maison 4 pièces sur un terrain de 270 m² 110m² - 650 000 € dont 4% TTC d'honoraires",
+   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61708302/maison-4-pieces-sur-un-terrain-de-270-m2.html",
+   "surface": 110.0,
+   "rooms": 4,
+   "price": 650000,
+   "n_mandats": 1,
+   "agency": "A&M Appartements & Maisons",
+   "first_seen": "2026-11-13",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61776143",
+   "aliases": [
+    "agence_principale_sevres_60977072",
+    "agence_principale_sevres_61444845",
+    "agence_principale_sevres_61453910",
+    "agence_principale_sevres_61542688",
+    "agence_principale_sevres_61666220",
+    "agence_principale_sevres_61707327",
+    "agence_principale_sevres_61719915",
+    "agence_principale_sevres_61754874",
+    "agence_principale_sevres_61776143"
+   ],
+   "fingerprint": "sevres|80|4",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Référence 735-S SEVRES RIVE GAUCHE - MAISON DE CHARME 545 000 € 4 pièces 80 m² EXCLUSIVITE AGENCE PRINCIPALE À quelques ",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61776143/sevres-rive-gauche-maison-de-charme.html",
+   "surface": 80.0,
+   "rooms": 4,
+   "price": 545000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-07-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61776148",
+   "aliases": [
+    "272266513",
+    "278382549",
+    "agence_principale_sevres_60816496",
+    "agence_principale_sevres_61446566",
+    "agence_principale_sevres_61547954",
+    "agence_principale_sevres_61562220",
+    "agence_principale_sevres_61702523",
+    "agence_principale_sevres_61776148",
+    "sl_26BBDKBNG4G2",
+    "sl_26TBEDBHVTP3",
+    "sl_26VYQN67DWZZ"
+   ],
+   "fingerprint": "sevres|115|6",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Exclusif Référence 707-S SEVRES RIVE GAUCHE - Maison avec jardin 745 000 € 6 pièces 115 m² EXCLUSIVITE AGENCE PRINCIPALE",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61776148/sevres-rive-gauche-maison-avec-jardin.html",
+   "surface": 115.0,
+   "rooms": 6,
+   "price": 745000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-06-14",
+   "first_seen_estimated": true,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "agence_principale_sevres_61468711",
+   "aliases": [
+    "agence_principale_sevres_61468711"
+   ],
+   "fingerprint": "sevres|80|4",
+   "commune": "sevres",
+   "quartier": "Rive Gauche, Sèvres",
+   "title": "Référence 721-S Sèvres Rive Gauche - Maison de charme avec extérieur, proche gare 595 000 € 4 pièces 80 m² À proximité d",
+   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61468711/sevres-rive-gauche-maison-de-charme-avec-exterieur-proche-gare.html",
+   "surface": 80.0,
+   "rooms": 4,
+   "price": 595000,
+   "n_mandats": 1,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-11-07",
+   "first_seen_estimated": false,
+   "last_seen": "2026-12-10",
+   "misses": 0
+  },
+  {
+   "canonical_id": "282554249",
+   "aliases": [
+    "280449765",
+    "282554249"
+   ],
+   "fingerprint": "sevres|130|6",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE - Sur la Rive droite de Sèvres, à proximité de la gare Sèvres-Ville-d'Avray (ligne L) et d",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/282554249/#",
+   "surface": 130.0,
+   "rooms": 6,
+   "price": 965000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-25",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-28",
+   "misses": 1
+  },
+  {
+   "canonical_id": "279317673",
+   "aliases": [
+    "279317673",
+    "280149093"
+   ],
+   "fingerprint": "sevres|228|8",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "Claire Michel vous propose ce bien : Dressée au centre d'un ravissant jardin, cette très jolie maison familiale, de 228 ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/279317673/#",
+   "surface": 228.0,
+   "rooms": 8,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-10",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-28",
+   "misses": 1
   },
   {
    "canonical_id": "264352093",
@@ -348,141 +2437,7 @@
    "first_seen": "2026-03-14",
    "first_seen_estimated": true,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "259216945",
-   "aliases": [
-    "259216945"
-   ],
-   "fingerprint": "ville-d'avray|382|8",
-   "commune": "ville-d'avray",
-   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
-   "title": "Ville-d'Avray. Située dans un secteur résidentiel recherché, à proximité immédiate du parc de Saint-Cloud et d'établisse",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/259216945/#",
-   "surface": 382.0,
-   "rooms": 8,
-   "price": 2150000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-14",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286047035",
-   "aliases": [
-    "275533063",
-    "280830403",
-    "286047035",
-    "aetm_61656217"
-   ],
-   "fingerprint": "ville-d'avray|170|7",
-   "commune": "ville-d'avray",
-   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
-   "title": "Dans un quartier recherché pour son calme et sa proximité à toutes les commodités du centre-ville, cette élégante demeur",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/286047035/#",
-   "surface": 170.0,
-   "rooms": 7,
-   "price": 1280000,
-   "n_mandats": 2,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-08-01",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286020161",
-   "aliases": [
-    "286020161",
-    "agence_principale_sevres_61655700"
-   ],
-   "fingerprint": "ville-d'avray|200|6",
-   "commune": "ville-d'avray",
-   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
-   "title": "Nichée dans un quartier recherché de Ville-d'Avray, au calme et à proximité immédiate de toutes les commodités, cette él",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/286020161/#",
-   "surface": 200.0,
-   "rooms": 6,
-   "price": 1280000,
-   "n_mandats": 2,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-11-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279383415",
-   "aliases": [
-    "259865199",
-    "275737277",
-    "279383415",
-    "279434193",
-    "279809237",
-    "280509193",
-    "282576405",
-    "283890263",
-    "284240281",
-    "aetm_59853933"
-   ],
-   "fingerprint": "ville-d'avray|250|10",
-   "commune": "ville-d'avray",
-   "quartier": "Cote d'Argent-Desvallieres-Gambetta, Ville-d'Avray",
-   "title": "RARE - Dans le très recherché triangle d'or de Ville-d'Avray, à la limite de Sèvres (rive droite), cette maison bénéfici",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47122/279383415/#",
-   "surface": 250.0,
-   "rooms": 10,
-   "price": 1750000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-22",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281550089",
-   "aliases": [
-    "281550089",
-    "281619759"
-   ],
-   "fingerprint": "saint-cloud|317|8",
-   "commune": "saint-cloud",
-   "quartier": "Centre, Saint-Cloud",
-   "title": "En Exclusivité - À l'abri des regards, au coeur d'un environnement résidentiel recherché de Saint-Cloud, ce loft familia",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/281550089/#",
-   "surface": 317.0,
-   "rooms": 8,
-   "price": 1795000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "278781575",
-   "aliases": [
-    "278781575"
-   ],
-   "fingerprint": "saint-cloud|258|10",
-   "commune": "saint-cloud",
-   "quartier": "Centre, Saint-Cloud",
-   "title": "Située dans une allée privée et sécurisée d'un des quartiers les plus prisé de Saint-Cloud, à proximité des commerces et",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47078/278781575/#",
-   "surface": 258.0,
-   "rooms": 10,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "281496517",
@@ -502,196 +2457,7 @@
    "first_seen": "2026-10-07",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280960901",
-   "aliases": [
-    "278967763",
-    "279486597",
-    "280960901"
-   ],
-   "fingerprint": "sevres|132|4",
-   "commune": "sevres",
-   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
-   "title": "Nichée dans un quartier résidentiel calme et recherché, à proximité immédiate de la forêt, cette élégante maison des ann",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47090/280960901/#",
-   "surface": 132.0,
-   "rooms": 4,
-   "price": 1190000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "258275613",
-   "aliases": [
-    "258275613"
-   ],
-   "fingerprint": "ville-d'avray|285|8",
-   "commune": "ville-d'avray",
-   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
-   "title": "Cette superbe demeure de 1860, édifiée sur une belle parcelle de 1060 m², idéalement orientée au sud, a été rénovée réce",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/258275613/#",
-   "surface": 285.0,
-   "rooms": 8,
-   "price": 2500000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-03",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283945633",
-   "aliases": [
-    "281766687",
-    "283945633"
-   ],
-   "fingerprint": "ville-d'avray|272|9",
-   "commune": "ville-d'avray",
-   "quartier": "Rue de Versailles-Monastere, Ville-d'Avray",
-   "title": "Exclusivité - Ville-d'Avray - Demeure familiale avec piscine nichée dans la verdure Emplacement exceptionnel en secteur ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47120/283945633/#",
-   "surface": 272.0,
-   "rooms": 9,
-   "price": 2480000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-10",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283047019",
-   "aliases": [
-    "272624927",
-    "280830395",
-    "282490145",
-    "283047019"
-   ],
-   "fingerprint": "ville-d'avray|329|10",
-   "commune": "ville-d'avray",
-   "quartier": "Ville-d'Avray",
-   "title": "Au cœur de Ville-d'Avray, maison de caractère fin du XIXe siècle de 350 m² sur un terrain clos et arboré de 1 585 m², ex",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/283047019/#",
-   "surface": 328.59,
-   "rooms": 10,
-   "price": 2700000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-06-18",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286999359",
-   "aliases": [
-    "286999359"
-   ],
-   "fingerprint": "ville-d'avray|237|7",
-   "commune": "ville-d'avray",
-   "quartier": "Thierry-Saint Cloud, Ville-d'Avray",
-   "title": "VILLE D'AVRAY (92) - DEMEURE D'EXCEPTION - 237 m² - JARDIN ARBORE de 555m² - CALME ABSOLU - Efficity et Adeline Bertholo",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47124/286999359/#",
-   "surface": 237.41,
-   "rooms": 7,
-   "price": 1650000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285508887",
-   "aliases": [
-    "285508887"
-   ],
-   "fingerprint": "ville-d'avray|174|6",
-   "commune": "ville-d'avray",
-   "quartier": "Thierry-Saint Cloud, Ville-d'Avray",
-   "title": "VILLE D'AVRAY (92) - ELEGANTE DEMEURE - 174m² - TERRASSE - JARDIN de 375m² - BEAUX VOLUMES - CALME ABSOLU - Dans un écri",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47124/285508887/#",
-   "surface": 174.0,
-   "rooms": 6,
-   "price": 1430000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-10",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "277700419",
-   "aliases": [
-    "277700419"
-   ],
-   "fingerprint": "ville-d'avray|356|14",
-   "commune": "ville-d'avray",
-   "quartier": "Centre-La Prairie, Ville-d'Avray",
-   "title": "À proximité immédiate de Saint-Cloud et de Sèvres, Engel & Völkers vous présente cette propriété de 908 m² offre une con",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47123/277700419/#",
-   "surface": 356.22,
-   "rooms": 14,
-   "price": 2390000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283458039",
-   "aliases": [
-    "283458039",
-    "283467921"
-   ],
-   "fingerprint": "ville-d'avray|355|10",
-   "commune": "ville-d'avray",
-   "quartier": "Ville-d'Avray",
-   "title": "Une maison de maîtres de 240 m² et son pavillon de 115 m², réunis autour d'une cour et d'un jardin sur 938 m² de terrain",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/283458039/#",
-   "surface": 355.0,
-   "rooms": 10,
-   "price": 2390000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-10-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279921133",
-   "aliases": [
-    "271723207",
-    "279921133",
-    "284007177"
-   ],
-   "fingerprint": "ville-d'avray|260|10",
-   "commune": "ville-d'avray",
-   "quartier": "Ville-d'Avray",
-   "title": "Immobilier.notaires® et l'office notarial SELAS 137 Notaires vous proposent : Maison / villa à vendre - VILLE D AVRAY (9",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38341/279921133/#",
-   "surface": 260.0,
-   "rooms": 10,
-   "price": 1800000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-06-08",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "273205857",
@@ -712,30 +2478,7 @@
    "first_seen": "2026-06-25",
    "first_seen_estimated": true,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280129755",
-   "aliases": [
-    "270136843",
-    "271923209",
-    "280129755",
-    "sl_262MBUEYYJQ2"
-   ],
-   "fingerprint": "chaville|140|7",
-   "commune": "chaville",
-   "quartier": "Les Petits Bois, Chaville",
-   "title": "COUP DE COEUR DE L'AGENCE Cette charmante maison décorée avec goût est nichée dans un coin privilégié de verdure, au cal",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/280129755/#",
-   "surface": 140.3,
-   "rooms": 7,
-   "price": 1076000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-05-20",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "264958461",
@@ -755,248 +2498,7 @@
    "first_seen": "2026-07-29",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286311507",
-   "aliases": [
-    "275351855",
-    "276613897",
-    "277296491",
-    "278052869",
-    "279531541",
-    "279622463",
-    "280385365",
-    "280641071",
-    "280966127",
-    "281445657",
-    "281749579",
-    "282124465",
-    "282899967",
-    "286311507"
-   ],
-   "fingerprint": "chaville|207|5",
-   "commune": "chaville",
-   "quartier": "Les Petits Bois, Chaville",
-   "title": "MAISON MEULIÈRE AVEC JARDIN - CHAVILLE Moriss Immobilier vous présente cette magnifique maison meulière de 177 m², au fo",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46915/286311507/#",
-   "surface": 207.0,
-   "rooms": 5,
-   "price": 1199000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-20",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "282322249",
-   "aliases": [
-    "282322249"
-   ],
-   "fingerprint": "sevres|380|9",
-   "commune": "sevres",
-   "quartier": "Monesse-Croix Bosset, Sèvres",
-   "title": "Nichée dans un écrin de verdure de 1 500m². cette somptueuse villa en pierre meulière à tourelle, d’une superficie de 43",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47096/282322249/#",
-   "surface": 380.0,
-   "rooms": 9,
-   "price": 2280000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "254793401",
-   "aliases": [
-    "254793401"
-   ],
-   "fingerprint": "sevres|143|6",
-   "commune": "sevres",
-   "quartier": "Monesse-Croix Bosset, Sèvres",
-   "title": "Située sur les coteaux recherchés de Sèvres, au calme d'un environnement résidentiel, cette villa contemporaine neuve of",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47096/254793401/#",
-   "surface": 143.0,
-   "rooms": 6,
-   "price": 1450000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2025-11-24",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "287022171",
-   "aliases": [
-    "287022171"
-   ],
-   "fingerprint": "marnes-la-coquette|185|7",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Située à quatre minutes à pied de la gare de Vaucresson et à proximité des commerces, cette maison des années 30 de 200 ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/287022171/#",
-   "surface": 184.95,
-   "rooms": 7,
-   "price": 1200000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284534031",
-   "aliases": [
-    "284534031"
-   ],
-   "fingerprint": "marnes-la-coquette|330|11",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Sur les hauteurs du bourg de Marnes-la-Coquette, au calme et à l'abri des regards, propriété de 380 m² édifiée sur une p",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/284534031/#",
-   "surface": 330.0,
-   "rooms": 11,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280371113",
-   "aliases": [
-    "280371113"
-   ],
-   "fingerprint": "marnes-la-coquette|292|7",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Au cœur de Marnes-la-Coquette, entre le parc de Saint-Cloud et la forêt de Fausses-Reposes, cette maison de type Mansart",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/280371113/#",
-   "surface": 292.0,
-   "rooms": 7,
-   "price": null,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281008951",
-   "aliases": [
-    "250870801",
-    "273272755",
-    "278747397",
-    "280830389",
-    "281008951",
-    "281980119",
-    "282490129",
-    "286637975"
-   ],
-   "fingerprint": "marnes-la-coquette|140|5",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Marne-la-Coquette, au coeur du très recherché Square Pasteur, ravissante maison du XIX siècle de 140 m2 pleine de charme",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/281008951/#",
-   "surface": 140.0,
-   "rooms": 5,
-   "price": 995000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283323849",
-   "aliases": [
-    "283323849"
-   ],
-   "fingerprint": "marnes-la-coquette|330|9",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "À quelques pas du parc de Saint-Cloud et de la forêt domaniale de Fausses-Reposes, en retrait d'une allée, cette maison ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/283323849/#",
-   "surface": 330.0,
-   "rooms": 9,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "273427315",
-   "aliases": [
-    "273427315",
-    "273433125"
-   ],
-   "fingerprint": "marnes-la-coquette|283|8",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Une demeure d'exception au cœur d'un écrin de verdure Nichée dans une allée privative, à Marnes-la-Coquette, cette éléga",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/273427315/#",
-   "surface": 283.0,
-   "rooms": 8,
-   "price": 1250000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "287908635",
-   "aliases": [
-    "287908635"
-   ],
-   "fingerprint": "marnes-la-coquette|195|6",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Katz Immobilier vous propose cette élégante maison familiale de 195m2 au sol , dont 135m2 loi carrez, 6 pièces répartie ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/287908635/#",
-   "surface": 195.0,
-   "rooms": 6,
-   "price": 930000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279698733",
-   "aliases": [
-    "279698733"
-   ],
-   "fingerprint": "marnes-la-coquette|234|8",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "EXCLUSIVITÉ - À l'abri des regards, au sein du très recherché Domaine de la Marche à Marnes-la-Coquette, cette maison fa",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279698733/#",
-   "surface": 233.89,
-   "rooms": 8,
-   "price": 1650000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "275943267",
@@ -1016,85 +2518,7 @@
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "240090777",
-   "aliases": [
-    "240090777"
-   ],
-   "fingerprint": "marnes-la-coquette|146|7",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Bel emplacement pour cette jolie villa ancienne de 146 m² (155 m² utiles) agrandie et bénéficiant d'une distribution con",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/240090777/#",
-   "surface": 146.0,
-   "rooms": 7,
-   "price": 1050000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "275059587",
-   "aliases": [
-    "265995427",
-    "274779239",
-    "275059587",
-    "275299199",
-    "279968881",
-    "281401063",
-    "281748055",
-    "282349947",
-    "282354389",
-    "286310429",
-    "sl_262Y3X8QVDVR",
-    "sl_26CU3T395ISW",
-    "sl_26F8LJ8F2Q6Q",
-    "sl_26FMSQNCSNVN",
-    "sl_26SRA6DRR5FI"
-   ],
-   "fingerprint": "viroflay|150|0",
-   "commune": "viroflay",
-   "quartier": "Les Aulnettes, Viroflay",
-   "title": "Votre consultant Barnes à Versailles - Damien Portail - vous propose en exclusivité une opportunité très rare à Viroflay",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/275059587/#",
-   "surface": 150.0,
-   "rooms": null,
-   "price": 1190000,
-   "n_mandats": 5,
-   "agency": "",
-   "first_seen": "2026-07-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280449049",
-   "aliases": [
-    "280449049",
-    "sl_268F5973Q8CH",
-    "sl_26CXR9YWBJPI",
-    "sl_26GSWVU3NN7D",
-    "sl_26LSJ2JX9XQD"
-   ],
-   "fingerprint": "viroflay|186|9",
-   "commune": "viroflay",
-   "quartier": "Les Aulnettes, Viroflay",
-   "title": "Située sur Viroflay Rive Droite, maison d'architecte, où vous apprécierez un séjour avec poêle et une belle hauteur sous",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/280449049/#",
-   "surface": 186.0,
-   "rooms": 9,
-   "price": 1040000,
-   "n_mandats": 3,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "278950681",
@@ -1159,579 +2583,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "286901305",
-   "aliases": [
-    "286901305"
-   ],
-   "fingerprint": "meudon|137|5",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Au cœur de Meudon, à proximité immédiate des commerces, des écoles et des transports, cette élégante maison de style meu",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/286901305/#",
-   "surface": 137.05,
-   "rooms": 5,
-   "price": 1190000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281639821",
-   "aliases": [
-    "251593851",
-    "251595575",
-    "281639821",
-    "281645309",
-    "285190127"
-   ],
-   "fingerprint": "meudon|256|11",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "Située dans le très recherché quartier du Val à Meudon, à mi-chemin entre Meudon Val-Fleury et Meudon Centre, cette supe",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/281639821/#",
-   "surface": 256.12,
-   "rooms": 11,
-   "price": 1480000,
-   "n_mandats": 3,
-   "agency": "",
-   "first_seen": "2025-10-18",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "278324395",
-   "aliases": [
-    "278324395"
-   ],
-   "fingerprint": "meudon|244|10",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Nichée sur les hauteurs de l’Observatoire de Meudon, cette somptueuse maison de maître du XIXème siècle bénéficie d’une ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/278324395/#",
-   "surface": 243.61,
-   "rooms": 10,
-   "price": 2300000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-31",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "268315697",
-   "aliases": [
-    "268315697"
-   ],
-   "fingerprint": "meudon|211|8",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Édifiée sur un agréable terrain paysager de 523 m², cette belle maison ancienne de 211 m² a été entièrement rénovée. Le ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/268315697/#",
-   "surface": 211.0,
-   "rooms": 8,
-   "price": 1650000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-04-29",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "268315701",
-   "aliases": [
-    "268315701"
-   ],
-   "fingerprint": "meudon|160|7",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Edifiée sur un terrain paysager de 445 m², cette belle maison ancienne d'une surface habitable de 160 m² a été entièreme",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/268315701/#",
-   "surface": 160.0,
-   "rooms": 7,
-   "price": 1350000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-04-29",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "269646231",
-   "aliases": [
-    "269646231"
-   ],
-   "fingerprint": "meudon|480|8",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "À l'abri des regards, dans une rue calme et résidentielle de Meudon Val-Fleury, cet ensemble immobilier singulier dévelo",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/269646231/#",
-   "surface": 480.0,
-   "rooms": 8,
-   "price": 2490000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-05-15",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "287426979",
-   "aliases": [
-    "282049515",
-    "282919521",
-    "284769657",
-    "285584881",
-    "286518549",
-    "287426979",
-    "287931023"
-   ],
-   "fingerprint": "meudon|183|7",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "MEUDON VAL FLEURY - Au cœur du quartier prisé de Meudon Val Fleury, STONEO vous propose en exclusivité cette charmante m",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/287426979/#",
-   "surface": 183.0,
-   "rooms": 7,
-   "price": 1235000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285980625",
-   "aliases": [
-    "279475811",
-    "285980625"
-   ],
-   "fingerprint": "meudon|250|7",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "À l'abri des regards, derrière une entrée discrète, cette élégante maison des années 1930, entièrement rénovée et agrand",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/285980625/#",
-   "surface": 250.0,
-   "rooms": 7,
-   "price": 1850000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285072111",
-   "aliases": [
-    "285072111"
-   ],
-   "fingerprint": "meudon|366|14",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "Avenue du Château- Sur une parcelle de 1763 m2 parfaitement au calme et sans vis-à-vis, énorme potentiel pour cette mais",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/285072111/#",
-   "surface": 366.0,
-   "rooms": 14,
-   "price": 1950000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284638633",
-   "aliases": [
-    "284638633"
-   ],
-   "fingerprint": "meudon|116|5",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "MEUDON VAL FLEURY Située dans le secteur recherché de Meudon Val Fleury, cette maison des années 1930 a fait l'objet d'u",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/284638633/#",
-   "surface": 116.0,
-   "rooms": 5,
-   "price": 949000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284079409",
-   "aliases": [
-    "284079409",
-    "aetm_61688461"
-   ],
-   "fingerprint": "meudon|215|8",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "RARE - Cette maison d'environ 215m² sur un terrain de 445m² et entièrement réhabilitée a su garder son âme ! Très belle ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/284079409/#",
-   "surface": 215.0,
-   "rooms": 8,
-   "price": 1650000,
-   "n_mandats": 2,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-31",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "284079417",
-   "aliases": [
-    "284079417",
-    "aetm_61688462"
-   ],
-   "fingerprint": "meudon|170|8",
-   "commune": "meudon",
-   "quartier": "Le Centre, Meudon",
-   "title": "RARE - Cette maison d'environ 170m² sur un terrain de 523m² entièrement réhabilitée a su garder son âme et un cachet ind",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47015/284079417/#",
-   "surface": 170.0,
-   "rooms": 8,
-   "price": 1350000,
-   "n_mandats": 2,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-31",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283349367",
-   "aliases": [
-    "266075393",
-    "283349367",
-    "sl_26J217ML6KG6",
-    "sl_26VKRJB8HZL9"
-   ],
-   "fingerprint": "meudon|193|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "À deux pas des commerces et des transports de Meudon Val Fleury, cette maison prend place dans une ancienne longère de l",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/283349367/#",
-   "surface": 193.0,
-   "rooms": 6,
-   "price": 1095000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283170067",
-   "aliases": [
-    "252269633",
-    "274583123",
-    "283170067",
-    "sl_26I1JYNKM3YP",
-    "sl_26ZA246PES2J"
-   ],
-   "fingerprint": "meudon|140|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "VAL FLEURY À seulement 2 minutes à pied de la gare RER C et du parc Paumier, découvrez cette agréable maison familiale d",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47014/283170067/#",
-   "surface": 140.0,
-   "rooms": 6,
-   "price": 1200000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-11",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285127289",
-   "aliases": [
-    "285127289"
-   ],
-   "fingerprint": "chaville|208|7",
-   "commune": "chaville",
-   "quartier": "Pavé des Gardes, Chaville",
-   "title": "À 15 km de Paris, face à l'étang d'Ursine et à la forêt de Meudon, cette maison familiale entièrement repensée offre un ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46920/285127289/#",
-   "surface": 208.0,
-   "rooms": 7,
-   "price": 1490000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "265788053",
-   "aliases": [
-    "265788053"
-   ],
-   "fingerprint": "chaville|150|8",
-   "commune": "chaville",
-   "quartier": "Louvois-Anatole France, Chaville",
-   "title": "Domaine privé du Parc Fourchon — Élégante demeure début XX? rénovée Nichée au cœur du prestigieux domaine privé du Parc ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/265788053/#",
-   "surface": 150.0,
-   "rooms": 8,
-   "price": 1180000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-03-31",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285665915",
-   "aliases": [
-    "285665915"
-   ],
-   "fingerprint": "chaville|146|7",
-   "commune": "chaville",
-   "quartier": "Père Komitas, Chaville",
-   "title": "iad France - Bertrand Sextius vous propose: ** Une adresse privilégiée au cOEur de Chaville !! ** Idéalement située en p",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/285665915/#",
-   "surface": 146.0,
-   "rooms": 7,
-   "price": 1046000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281645275",
-   "aliases": [
-    "270387453",
-    "270477905",
-    "271923183",
-    "280130295",
-    "281645275",
-    "283049451",
-    "sl_267JAYBMABN8",
-    "sl_26FYEFK98JJI",
-    "sl_26N4GC52VESK",
-    "sl_26R4T6YNK835"
-   ],
-   "fingerprint": "chaville|146|6",
-   "commune": "chaville",
-   "quartier": "Louvois-Anatole France, Chaville",
-   "title": "Dans le très recherché Domaine du Parc Fourchon, à la limite de Viroflay, cette élégante maison meulière bénéficie d'un ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46921/281645275/#",
-   "surface": 146.0,
-   "rooms": 6,
-   "price": 995000,
-   "n_mandats": 4,
-   "agency": "",
-   "first_seen": "2026-05-23",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280452221",
-   "aliases": [
-    "270362135",
-    "271128619",
-    "274504929",
-    "274514695",
-    "275262967",
-    "275296571",
-    "280452221",
-    "sl_26J7BGKHKVI8",
-    "sl_26PTR9TVKXMP",
-    "sl_26RFHHVLD4DX",
-    "sl_26S3AWU212VZ"
-   ],
-   "fingerprint": "chaville|163|7",
-   "commune": "chaville",
-   "quartier": "Père Komitas, Chaville",
-   "title": "Au calme d'une impasse, à proximité immédiate de la forêt de Fausses Reposes, maison familiale 7 pièces comprenant 4 cha",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/280452221/#",
-   "surface": 163.0,
-   "rooms": 7,
-   "price": 849000,
-   "n_mandats": 4,
-   "agency": "",
-   "first_seen": "2026-07-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279974783",
-   "aliases": [
-    "279974783",
-    "282522251",
-    "284403487",
-    "aetm_61640054",
-    "aetm_61696896",
-    "sl_26B5YW43LZ6B",
-    "sl_26LLRXWVXEPE"
-   ],
-   "fingerprint": "chaville|142|5",
-   "commune": "chaville",
-   "quartier": "Père Komitas, Chaville",
-   "title": "Coup de coeur de l'Agence - Au bout d'une impasse au calme, agréable Maison en bois construite en 2014 et re bardée (ver",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46917/279974783/#",
-   "surface": 142.0,
-   "rooms": 5,
-   "price": 899000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279971401",
-   "aliases": [
-    "266078679",
-    "279971401",
-    "sl_26JUMWM8NFY3"
-   ],
-   "fingerprint": "chaville|190|8",
-   "commune": "chaville",
-   "quartier": "Étang de Brisemiche, Chaville",
-   "title": "Idéalement située, proche de la forêt et de toutes commodités (gare, écoles, commerces), cette vaste maison alliant mode",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46923/279971401/#",
-   "surface": 190.0,
-   "rooms": 8,
-   "price": 1190000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-07-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "278148301",
-   "aliases": [
-    "275232481",
-    "278148301"
-   ],
-   "fingerprint": "chaville|104|5",
-   "commune": "chaville",
-   "quartier": "Monesse-Roger Salendro, Chaville",
-   "title": "À la limite de Chaville et Sèvres, à 3 minutes à pied des commerces du centre-ville et environ 15 minutes à pied de la g",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46916/278148301/#",
-   "surface": 104.0,
-   "rooms": 5,
-   "price": 829500,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "272296747",
-   "aliases": [
-    "272296747",
-    "sl_26UT18NS4P98"
-   ],
-   "fingerprint": "chaville|158|6",
-   "commune": "chaville",
-   "quartier": "Pavé des Gardes, Chaville",
-   "title": "EN EXCLUSIVITE -CHAVILLE Proche du Centre et des gares RG/RD -RER C Au calme d'une petite impasse pavillonnaire, à proxi",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46920/272296747/#",
-   "surface": 157.92,
-   "rooms": 6,
-   "price": 990000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-06-14",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "285220525",
-   "aliases": [
-    "285220525"
-   ],
-   "fingerprint": "chaville|175|6",
-   "commune": "chaville",
-   "quartier": "Étang Saint Denis, Chaville",
-   "title": "Un lieu de vie singulier, entre esprit loft et douceur méditerranéenne Au cœur d'un quartier pavillonnaire paisible, à q",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-46918/285220525/#",
-   "surface": 175.0,
-   "rooms": 6,
-   "price": 936000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-10",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279597399",
-   "aliases": [
-    "278821949",
-    "279597399",
-    "agence_principale_sevres_61455950"
-   ],
-   "fingerprint": "chaville|180|7",
-   "commune": "chaville",
-   "quartier": "Chaville",
-   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE - À l'abri des regards, dans l'un des secteurs les plus recherchés de Chaville, à quelques",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38315/279597399/#",
-   "surface": 180.0,
-   "rooms": 7,
-   "price": 1495000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281345295",
-   "aliases": [
-    "280757577",
-    "281345295",
-    "286310393"
-   ],
-   "fingerprint": "viroflay|135|5",
-   "commune": "viroflay",
-   "quartier": "La Ville Au Bois, Viroflay",
-   "title": "Cette charmante maison meulière de 125m² au sol est située dans une rue calme, à proximité immédiate du centre-ville, de",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45798/281345295/#",
-   "surface": 135.0,
-   "rooms": 5,
-   "price": 1029600,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "285823857",
    "aliases": [
     "285823857"
@@ -1748,342 +2599,6 @@
    "agency": "",
    "first_seen": "2026-11-13",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "269145095",
-   "aliases": [
-    "269145095",
-    "286589933"
-   ],
-   "fingerprint": "viroflay|213|6",
-   "commune": "viroflay",
-   "quartier": "Le Haras, Viroflay",
-   "title": "La Bastide Immobilière vous propose à la vente cette maison contemporaine de 2020, située au calme d'une rue résidentiel",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45800/269145095/#",
-   "surface": 213.0,
-   "rooms": 6,
-   "price": 1250000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-05-09",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283274941",
-   "aliases": [
-    "281259763",
-    "283274941"
-   ],
-   "fingerprint": "velizy-villacoublay|140|8",
-   "commune": "velizy-villacoublay",
-   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
-   "title": "À la limite de Vélizy-Villacoublay et de Chaville, cette maison de ville familiale de 140 m² séduit par sa luminosité, s",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/283274941/#",
-   "surface": 140.0,
-   "rooms": 8,
-   "price": 848000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "280448391",
-   "aliases": [
-    "280448391"
-   ],
-   "fingerprint": "velizy-villacoublay|180|7",
-   "commune": "velizy-villacoublay",
-   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
-   "title": "Découvrez cette magnifique maison neuve, idéale pour une famille en quête de confort et de modernité, bénéficiant de 5 c",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/280448391/#",
-   "surface": 180.0,
-   "rooms": 7,
-   "price": 1090000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "278074811",
-   "aliases": [
-    "258482007",
-    "273277233",
-    "278074811"
-   ],
-   "fingerprint": "velizy-villacoublay|175|6",
-   "commune": "velizy-villacoublay",
-   "quartier": "Velizy Bas-Centre Nord, Vélizy-Villacoublay",
-   "title": "iad France - Sylvain Etievant vous propose: Maison familiale de 170 m² avec jardin paysagé et piscine. À proximité imméd",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45758/278074811/#",
-   "surface": 175.0,
-   "rooms": 6,
-   "price": 849000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-06",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "276721479",
-   "aliases": [
-    "276721479",
-    "sl_26G9Z1Y2ETQ1"
-   ],
-   "fingerprint": "viroflay|196|8",
-   "commune": "viroflay",
-   "quartier": "Viroflay",
-   "title": "VIROFLAY (78220), GVI vous propose à la vente, quartier du Haras, une maison individuelle non mitoyenne des années 60, d",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-34158/276721479/#",
-   "surface": 196.0,
-   "rooms": 8,
-   "price": 998000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286032895",
-   "aliases": [
-    "286032895"
-   ],
-   "fingerprint": "viroflay|213|8",
-   "commune": "viroflay",
-   "quartier": "Viroflay",
-   "title": "Découvrez cette maison individuelle conçue pour le bien-être au quotidien ! ESSA IMMOBILIER L'AGENCE DE VIROFLAY vous pr",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-34158/286032895/#",
-   "surface": 212.92,
-   "rooms": 8,
-   "price": 1250000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "259061817",
-   "aliases": [
-    "259061817"
-   ],
-   "fingerprint": "viroflay|364|16",
-   "commune": "viroflay",
-   "quartier": "Les Aulnettes, Viroflay",
-   "title": "Sous promesse. Exclusivité. Votre consultant BARNES - Damien Portail - a le privilège de vous présenter cette incroyable",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45797/259061817/#",
-   "surface": 364.0,
-   "rooms": 16,
-   "price": 1995000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-01-12",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286310421",
-   "aliases": [
-    "272649319",
-    "276401765",
-    "276401767",
-    "286310421",
-    "286310469",
-    "sl_26DSRJMA6MKC",
-    "sl_26GZUKUI6WPI",
-    "sl_26P4ZI964V6D",
-    "sl_26X65156PUEF",
-    "sl_273838459"
-   ],
-   "fingerprint": "viroflay|116|5",
-   "commune": "viroflay",
-   "quartier": "Forêt, Viroflay",
-   "title": "TRIPLEX NEUF LIVRE EN SEPTEMBRE 2026 Découvrez ce bien contemporain de 116 m² situé à proximité des commerces et de la g",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45795/286310421/",
-   "surface": 116.0,
-   "rooms": 5,
-   "price": 911000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-06-18",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281802343",
-   "aliases": [
-    "281110027",
-    "281802343",
-    "282794359",
-    "sl_26A65EC8NXX8",
-    "sl_26AH5YFVWEXP"
-   ],
-   "fingerprint": "viroflay|127|6",
-   "commune": "viroflay",
-   "quartier": "Rive Gauche, Viroflay",
-   "title": "Maison familiale de 127 m² habitables (162 m² au sol) sur trois niveaux, au cœur de Viroflay. Ancienne grange en pierre ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45801/281802343/#",
-   "surface": 127.0,
-   "rooms": 6,
-   "price": 1196000,
-   "n_mandats": 3,
-   "agency": "",
-   "first_seen": "2026-10-01",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "288204087",
-   "aliases": [
-    "288204087"
-   ],
-   "fingerprint": "sevres|200|7",
-   "commune": "sevres",
-   "quartier": "Bruyères-Postillons-Jaurès-Val Allard, Sèvres",
-   "title": "EXCLUSIVITÉ AGENCE PRINCIPALE Cette maison contemporaine conjugue avec justesse élégance architecturale, confort absolu ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47089/288204087/#",
-   "surface": 200.0,
-   "rooms": 7,
-   "price": 1450000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "279965545",
-   "aliases": [
-    "262237097",
-    "270136255",
-    "273404183",
-    "279965545",
-    "280491077",
-    "sl_263WGPV8FVQN",
-    "sl_26AVWJNGWBNU",
-    "sl_26FIB5T6BQHQ",
-    "sl_26HP3F7SQ188",
-    "sl_26J1JBXETI39",
-    "sl_26J8JQ4VY8KK",
-    "sl_26KBJCLEHNSP",
-    "sl_26L1HU26R2PH",
-    "sl_26NTDNMRU9I6",
-    "sl_26W8EIJ8U5MD",
-    "sl_26X9H61THFRP"
-   ],
-   "fingerprint": "viroflay|140|7",
-   "commune": "viroflay",
-   "quartier": "Les Arcades, Viroflay",
-   "title": "Agréable maison familiale au coeur d'un quartier prisé entre gare et centre ville. Elle offre un double séjour avec une ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45799/279965545/",
-   "surface": 140.0,
-   "rooms": 7,
-   "price": 945000,
-   "n_mandats": 3,
-   "agency": "",
-   "first_seen": "2026-05-20",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "281755525",
-   "aliases": [
-    "280375569",
-    "281755525"
-   ],
-   "fingerprint": "viroflay|230|7",
-   "commune": "viroflay",
-   "quartier": "Rive Droite, Viroflay",
-   "title": "Exclusivité. Votre consultant spécialisé Barnes - Damien Portail - a le plaisir de vous présenter à la vente cette super",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45796/281755525/",
-   "surface": 230.0,
-   "rooms": 7,
-   "price": 1790000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "283133629",
-   "aliases": [
-    "283133629"
-   ],
-   "fingerprint": "versailles|128|5",
-   "commune": "versailles",
-   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
-   "title": "À Versailles, dans le quartier recherché de Montreuil, cette maison individuelle de plain-pied offre un art de vivre rar",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/283133629/",
-   "surface": 127.5,
-   "rooms": 5,
-   "price": 1270000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "282426729",
-   "aliases": [
-    "273280367",
-    "282426729"
-   ],
-   "fingerprint": "versailles|151|5",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "Située dans le quartier très recherché de Porchefontaine à Versailles, cette agréable maison baignée de lumière développ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282426729/",
-   "surface": 151.0,
-   "rooms": 5,
-   "price": 1210000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "257808697",
-   "aliases": [
-    "257808697",
-    "265849707"
-   ],
-   "fingerprint": "versailles|126|7",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "VERSAILLES Porchefontaine, à 3 minutes de sa place du marché et de ses commerces, très jolie meulière bien entretenue, d",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/257808697/",
-   "surface": 125.5,
-   "rooms": 7,
-   "price": 798000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-04-01",
-   "first_seen_estimated": true,
    "last_seen": "2026-11-28",
    "misses": 0
   },
@@ -2108,53 +2623,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "287726843",
-   "aliases": [
-    "287726843"
-   ],
-   "fingerprint": "versailles|152|6",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "Votre agence immobilière FREDeLION vous présente cette maison individuelle de 152 m², avec un jardin de plus de 100 m², ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/287726843/",
-   "surface": 152.0,
-   "rooms": 6,
-   "price": 798000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "286100661",
-   "aliases": [
-    "273905405",
-    "278385031",
-    "280130479",
-    "280986205",
-    "283853279",
-    "286100661",
-    "agence_principale_sevres_60919033",
-    "agence_principale_sevres_61446618"
-   ],
-   "fingerprint": "sevres|140|8",
-   "commune": "sevres",
-   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
-   "title": "1 / 12 E 795 000 € Maison à vendre 8 pièces · 5 chambres · 140 m² · 393 m² de terrain Ernest Renan-Chataigneraie, Sèvres",
-   "url": "https://www.bellesdemeures.com/286100661/detail.htm",
-   "surface": 140.0,
-   "rooms": 8,
-   "price": 795000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-07-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "286985025",
    "aliases": [
     "284534645",
@@ -2173,7 +2641,7 @@
    "first_seen": "2026-11-04",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "280631607",
@@ -2196,7 +2664,7 @@
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "sl_26PHVYCCJJF6",
@@ -2294,36 +2762,6 @@
    "n_mandats": 1,
    "agency": "",
    "first_seen": "2026-05-24",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61776148",
-   "aliases": [
-    "272266513",
-    "278382549",
-    "agence_principale_sevres_60816496",
-    "agence_principale_sevres_61446566",
-    "agence_principale_sevres_61547954",
-    "agence_principale_sevres_61562220",
-    "agence_principale_sevres_61702523",
-    "agence_principale_sevres_61776148",
-    "sl_26BBDKBNG4G2",
-    "sl_26TBEDBHVTP3",
-    "sl_26VYQN67DWZZ"
-   ],
-   "fingerprint": "sevres|115|6",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Exclusif Référence 707-S SEVRES RIVE GAUCHE - Maison avec jardin 745 000 € 6 pièces 115 m² EXCLUSIVITE AGENCE PRINCIPALE",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61776148/sevres-rive-gauche-maison-avec-jardin.html",
-   "surface": 115.0,
-   "rooms": 6,
-   "price": 745000,
-   "n_mandats": 2,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-06-14",
    "first_seen_estimated": true,
    "last_seen": "2026-11-28",
    "misses": 0
@@ -2524,27 +2962,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "287775503",
-   "aliases": [
-    "287775503",
-    "sl_26ZNACQJD48F"
-   ],
-   "fingerprint": "meudon|130|6",
-   "commune": "meudon",
-   "quartier": "Val Fleury, Meudon",
-   "title": "1 / 8 Nouveau 1 100 000 € Maison à vendre 6 pièces · 3 chambres · 130 m² Val Fleury, Meudon (92190) Version: 1.4.0 Charm",
-   "url": "https://www.bellesdemeures.com/287775503/detail.htm",
-   "surface": 130.0,
-   "rooms": 6,
-   "price": 1100000,
-   "n_mandats": 2,
-   "agency": "",
-   "first_seen": "2026-11-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "sl_26BKDUEAM3U7",
    "aliases": [
     "sl_26BKDUEAM3U7"
@@ -2732,26 +3149,6 @@
    "n_mandats": 1,
    "agency": "",
    "first_seen": "2026-10-31",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "sl_26I1JYNKM3YP",
-   "aliases": [
-    "sl_26I1JYNKM3YP"
-   ],
-   "fingerprint": "meudon|140|5",
-   "commune": "meudon",
-   "quartier": "Bas Meudon, Meudon",
-   "title": "1 / 16 C 1 150 000 € Maison à vendre 5 pièces · 4 chambres · 140 m² · 138 m² de terrain Bas Meudon, Meudon (92190) Versi",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/meudon-92190/26I1JYNKM3YP",
-   "surface": 140.0,
-   "rooms": 5,
-   "price": 1150000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-28",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
    "misses": 0
@@ -3066,27 +3463,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "sl_268MWC7K54A1",
-   "aliases": [
-    "278921967",
-    "sl_268MWC7K54A1"
-   ],
-   "fingerprint": "chaville|180|7",
-   "commune": "chaville",
-   "quartier": "Étang Saint Denis, Chaville",
-   "title": "1 / 18 G 840 000 € Maison à vendre 7 pièces · 5 chambres · 180 m² · 615 m² de terrain Étang Saint Denis, Chaville (92370",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/hauts-de-seine-92/chaville-92370/268MWC7K54A1",
-   "surface": 180.0,
-   "rooms": 7,
-   "price": 840000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "sl_266LNDR976LX",
    "aliases": [
     "sl_266LNDR976LX",
@@ -3321,26 +3697,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "sl_26HP3F7SQ188",
-   "aliases": [
-    "sl_26HP3F7SQ188"
-   ],
-   "fingerprint": "viroflay|139|6",
-   "commune": "viroflay",
-   "quartier": "La Ville Au Bois, Viroflay",
-   "title": "1 / 20 C 1 029 600 € Maison à vendre 6 pièces · 4 chambres · 139 m² La Ville Au Bois, Viroflay (78220) Version: 1.4.0 CO",
-   "url": "https://www.seloger.com/annonce/achat/ile-de-france/yvelines-78/viroflay-78220/26HP3F7SQ188",
-   "surface": 139.0,
-   "rooms": 6,
-   "price": 1029600,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "sl_26BZBZFNQTEC",
    "aliases": [
     "275299139",
@@ -3444,47 +3800,6 @@
    "misses": 0
   },
   {
-   "canonical_id": "aetm_61708302",
-   "aliases": [
-    "aetm_61708302"
-   ],
-   "fingerprint": "sevres|110|4",
-   "commune": "sevres",
-   "quartier": "Sèvres",
-   "title": "SEVRES Bruyères Maison 4 pièces sur un terrain de 270 m² 110m² - 650 000 € dont 4% TTC d'honoraires",
-   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61708302/maison-4-pieces-sur-un-terrain-de-270-m2.html",
-   "surface": 110.0,
-   "rooms": 4,
-   "price": 650000,
-   "n_mandats": 1,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-11-13",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "aetm_61639328",
-   "aliases": [
-    "283027353",
-    "aetm_61639328"
-   ],
-   "fingerprint": "meudon|210|7",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "MEUDON Stalingrad Maison 7 pièces sur un terrain de 115m² 210m² - 1 300 000 €",
-   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61639328/maison-7-pieces-sur-un-terrain-de-115m2.html",
-   "surface": 210.0,
-   "rooms": 7,
-   "price": 1300000,
-   "n_mandats": 1,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
    "canonical_id": "aetm_61608794",
    "aliases": [
     "aetm_61608794"
@@ -3500,79 +3815,6 @@
    "n_mandats": 1,
    "agency": "A&M Appartements & Maisons",
    "first_seen": "2026-10-16",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "aetm_61604873",
-   "aliases": [
-    "282932031",
-    "aetm_61604873"
-   ],
-   "fingerprint": "meudon|240|7",
-   "commune": "meudon",
-   "quartier": "Meudon",
-   "title": "MEUDON Maison 7 pièces sur un terrain de 422 m² 240m² - 1 875 000 €",
-   "url": "https://www.aetm-immobilier.com/../fiches/4-40-26_61604873/maison-7-pieces-sur-un-terrain-de-422-m2.html",
-   "surface": 240.0,
-   "rooms": 7,
-   "price": 1875000,
-   "n_mandats": 1,
-   "agency": "A&M Appartements & Maisons",
-   "first_seen": "2026-10-19",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61776143",
-   "aliases": [
-    "agence_principale_sevres_60977072",
-    "agence_principale_sevres_61444845",
-    "agence_principale_sevres_61453910",
-    "agence_principale_sevres_61542688",
-    "agence_principale_sevres_61666220",
-    "agence_principale_sevres_61707327",
-    "agence_principale_sevres_61719915",
-    "agence_principale_sevres_61754874",
-    "agence_principale_sevres_61776143"
-   ],
-   "fingerprint": "sevres|80|4",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Référence 735-S SEVRES RIVE GAUCHE - MAISON DE CHARME 545 000 € 4 pièces 80 m² EXCLUSIVITE AGENCE PRINCIPALE À quelques ",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61776143/sevres-rive-gauche-maison-de-charme.html",
-   "surface": 80.0,
-   "rooms": 4,
-   "price": 545000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-07-25",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61776247",
-   "aliases": [
-    "278671965",
-    "agence_principale_sevres_60807699",
-    "agence_principale_sevres_61454238",
-    "agence_principale_sevres_61703030",
-    "agence_principale_sevres_61776247"
-   ],
-   "fingerprint": "sevres|235|12",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Exclusif Référence 661-S SEVRES RIVE GAUCHE - DEMEURE DE CHARME 1 270 000 € 12 pièces 235 m² EXCLUSIVITÉ AGENCE PRINCIPA",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61776247/sevres-rive-gauche-demeure-de-charme.html",
-   "surface": 235.0,
-   "rooms": 12,
-   "price": 1270000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-07-25",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
    "misses": 0
@@ -3596,27 +3838,7 @@
    "first_seen": "2026-09-25",
    "first_seen_estimated": false,
    "last_seen": "2026-11-28",
-   "misses": 0
-  },
-  {
-   "canonical_id": "agence_principale_sevres_61468711",
-   "aliases": [
-    "agence_principale_sevres_61468711"
-   ],
-   "fingerprint": "sevres|80|4",
-   "commune": "sevres",
-   "quartier": "Rive Gauche, Sèvres",
-   "title": "Référence 721-S Sèvres Rive Gauche - Maison de charme avec extérieur, proche gare 595 000 € 4 pièces 80 m² À proximité d",
-   "url": "https://www.agenceprincipalesevres.com/../fiches/4-40-26_61468711/sevres-rive-gauche-maison-de-charme-avec-exterieur-proche-gare.html",
-   "surface": 80.0,
-   "rooms": 4,
-   "price": 595000,
-   "n_mandats": 1,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-28",
-   "misses": 0
+   "misses": 1
   },
   {
    "canonical_id": "282642039",
@@ -3637,7 +3859,7 @@
    "first_seen": "2026-10-16",
    "first_seen_estimated": false,
    "last_seen": "2026-11-25",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "285545405",
@@ -3658,33 +3880,6 @@
    "first_seen_estimated": false,
    "last_seen": "2026-11-25",
    "misses": 1
-  },
-  {
-   "canonical_id": "287765273",
-   "aliases": [
-    "283810885",
-    "284772757",
-    "285191025",
-    "285553609",
-    "286313283",
-    "286330097",
-    "286807065",
-    "287765273"
-   ],
-   "fingerprint": "versailles|149|5",
-   "commune": "versailles",
-   "quartier": "Bernard de Jussieu-Petits Bois-Picardie, Versailles",
-   "title": "À Versailles, cette maison T5 de 149 m² affiche un DPE A. Son extérieur de 27,3 m² et son jardin de 259,7 m² constituent",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45780/287765273/",
-   "surface": 149.0,
-   "rooms": 5,
-   "price": 1540000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-25",
-   "misses": 0
   },
   {
    "canonical_id": "287707473",
@@ -3792,52 +3987,6 @@
    "misses": 1
   },
   {
-   "canonical_id": "282054619",
-   "aliases": [
-    "280842285",
-    "282054619",
-    "agence_principale_sevres_61546043",
-    "agence_principale_sevres_61628691"
-   ],
-   "fingerprint": "sevres|194|8",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Environnement exceptionnel - En bordure du Parc de Saint-Cloud, sur un vaste terrain exposé plein Sud et dominant la val",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/282054619/#",
-   "surface": 194.0,
-   "rooms": 8,
-   "price": 1595000,
-   "n_mandats": 2,
-   "agency": "Agence Principale Sèvres",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-22",
-   "misses": 2
-  },
-  {
-   "canonical_id": "278372951",
-   "aliases": [
-    "271664505",
-    "278372951",
-    "agence_principale_sevres_60782088",
-    "agence_principale_sevres_61446227"
-   ],
-   "fingerprint": "sevres|160|9",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "SÈVRES RIVE DROITE - Maison de charme avec vues dégagées Adresse recherchée, à proximité immédiate de la gare de Sèvres ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/278372951/#",
-   "surface": 160.0,
-   "rooms": 9,
-   "price": 1595000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-06-07",
-   "first_seen_estimated": true,
-   "last_seen": "2026-11-22",
-   "misses": 2
-  },
-  {
    "canonical_id": "240012437",
    "aliases": [
     "240012437"
@@ -3855,7 +4004,7 @@
    "first_seen": "2026-07-31",
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "239124857",
@@ -3875,7 +4024,7 @@
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "256571471",
@@ -3895,7 +4044,7 @@
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "265861055",
@@ -3916,7 +4065,7 @@
    "first_seen": "2026-08-05",
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
-   "misses": 1
+   "misses": 2
   },
   {
    "canonical_id": "284210763",
@@ -3938,46 +4087,6 @@
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
    "misses": 2
-  },
-  {
-   "canonical_id": "280027141",
-   "aliases": [
-    "280027141"
-   ],
-   "fingerprint": "sevres|285|10",
-   "commune": "sevres",
-   "quartier": "Bruyères-Postillons-Jaurès-Val Allard, Sèvres",
-   "title": "Amateurs de lieux uniques et de belles surprises, cette propriété est faite pour vous ! Découvrez cet ensemble immobilie",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47089/280027141/",
-   "surface": 285.0,
-   "rooms": 10,
-   "price": 1560000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-22",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-22",
-   "misses": 2
-  },
-  {
-   "canonical_id": "282782901",
-   "aliases": [
-    "282782901"
-   ],
-   "fingerprint": "versailles|228|9",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "Dans le quartier résidentiel de Porchefontaine, cette maison en partie en meulière offre 147 m² habitables, 82 m² de sur",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/282782901/",
-   "surface": 228.0,
-   "rooms": 9,
-   "price": 1290000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-11-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-22",
-   "misses": 0
   },
   {
    "canonical_id": "286970385",
@@ -4152,26 +4261,6 @@
    "first_seen": "2026-10-07",
    "first_seen_estimated": false,
    "last_seen": "2026-11-22",
-   "misses": 2
-  },
-  {
-   "canonical_id": "279477439",
-   "aliases": [
-    "279477439"
-   ],
-   "fingerprint": "marnes-la-coquette|348|8",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "Situation exceptionnelle et unique sur la place du village de Marnes-la-Coquette, dans une ambiance bucolique et boisée ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279477439/#",
-   "surface": 347.71,
-   "rooms": 8,
-   "price": 1650000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-28",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-19",
    "misses": 2
   },
   {
@@ -4785,26 +4874,6 @@
    "retired_on": "2026-09-01"
   },
   {
-   "canonical_id": "275310819",
-   "aliases": [
-    "275310819"
-   ],
-   "fingerprint": "versailles|107|6",
-   "commune": "versailles",
-   "quartier": "Chantiers-Prochefontaine, Versailles",
-   "title": "VERSAILLES - Porchefontaine – Maison de 107,12 m² entièrement refaite à neuf Maison familiale, avec 4 chambres, idéaleme",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-45782/275310819/",
-   "surface": 107.12,
-   "rooms": 6,
-   "price": 960000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-07",
-   "first_seen_estimated": false,
-   "last_seen": "2026-08-22",
-   "retired_on": "2026-09-01"
-  },
-  {
    "canonical_id": "265788349",
    "aliases": [
     "265788349"
@@ -4943,26 +5012,6 @@
    "first_seen_estimated": false,
    "last_seen": "2026-08-31",
    "retired_on": "2026-09-07"
-  },
-  {
-   "canonical_id": "270612203",
-   "aliases": [
-    "270612203"
-   ],
-   "fingerprint": "sevres|154|7",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Dans le quartier résidentiel « Brancas » à Sèvres, à proximité immédiate des écoles internationales, une jolie maison fa",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/270612203/#",
-   "surface": 153.88,
-   "rooms": 7,
-   "price": 1300000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-05-26",
-   "first_seen_estimated": true,
-   "last_seen": "2026-09-01",
-   "retired_on": "2026-09-10"
   },
   {
    "canonical_id": "277447953",
@@ -5190,27 +5239,6 @@
    "first_seen_estimated": false,
    "last_seen": "2026-08-31",
    "retired_on": "2026-09-13"
-  },
-  {
-   "canonical_id": "277733511",
-   "aliases": [
-    "264640331",
-    "277733511"
-   ],
-   "fingerprint": "sevres|560|7",
-   "commune": "sevres",
-   "quartier": "Ernest Renan-Chataigneraie, Sèvres",
-   "title": "Sèvres, maison d'Architecte neuve de 560 m2 sur un terrain de 954 m2. Composée de 3 niveaux accessibles par un escalier ",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47090/277733511/#",
-   "surface": 560.0,
-   "rooms": 7,
-   "price": 5000000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-08-05",
-   "first_seen_estimated": false,
-   "last_seen": "2026-09-07",
-   "retired_on": "2026-09-16"
   },
   {
    "canonical_id": "219230995",
@@ -6301,27 +6329,6 @@
    "retired_on": "2026-10-22"
   },
   {
-   "canonical_id": "279754475",
-   "aliases": [
-    "278750789",
-    "279754475"
-   ],
-   "fingerprint": "sevres|187|6",
-   "commune": "sevres",
-   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
-   "title": "Magnifique maison en pierre meulière typique du bassin Parisien revisitée par sa propriétaire comme un cottage Anglais a",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/279754475/#",
-   "surface": 187.0,
-   "rooms": 6,
-   "price": 1490000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-09-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-10-16",
-   "retired_on": "2026-10-25"
-  },
-  {
    "canonical_id": "280830397",
    "aliases": [
     "274259733",
@@ -6407,26 +6414,6 @@
    "first_seen_estimated": false,
    "last_seen": "2026-10-19",
    "retired_on": "2026-10-28"
-  },
-  {
-   "canonical_id": "270698719",
-   "aliases": [
-    "270698719"
-   ],
-   "fingerprint": "marnes-la-coquette|215|8",
-   "commune": "marnes-la-coquette",
-   "quartier": "Marnes-la-Coquette",
-   "title": "92430 MARNES-LA-COQUETTE - MAISON FAMILIALE DE 215 M² - 6 CHAMBRES - JARDIN SANS VIS-À-VIS - DPE C - SOUS-SOL TOTAL - PL",
-   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/270698719/#",
-   "surface": 215.0,
-   "rooms": 8,
-   "price": 1390000,
-   "n_mandats": 1,
-   "agency": "",
-   "first_seen": "2026-10-04",
-   "first_seen_estimated": false,
-   "last_seen": "2026-10-22",
-   "retired_on": "2026-10-31"
   },
   {
    "canonical_id": "sl_26UPV2NUDYYD",
@@ -7650,10 +7637,84 @@
    "first_seen_estimated": false,
    "last_seen": "2026-11-16",
    "retired_on": "2026-11-28"
+  },
+  {
+   "canonical_id": "282054619",
+   "aliases": [
+    "280842285",
+    "282054619",
+    "agence_principale_sevres_61546043",
+    "agence_principale_sevres_61628691"
+   ],
+   "fingerprint": "sevres|194|8",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "Environnement exceptionnel - En bordure du Parc de Saint-Cloud, sur un vaste terrain exposé plein Sud et dominant la val",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/282054619/#",
+   "surface": 194.0,
+   "rooms": 8,
+   "price": 1595000,
+   "n_mandats": 2,
+   "agency": "Agence Principale Sèvres",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-22",
+   "retired_on": "2026-12-10"
+  },
+  {
+   "canonical_id": "278372951",
+   "aliases": [
+    "271664505",
+    "278372951",
+    "agence_principale_sevres_60782088",
+    "agence_principale_sevres_61446227"
+   ],
+   "fingerprint": "sevres|160|9",
+   "commune": "sevres",
+   "quartier": "Brancas-Fontenelles-Beauregard, Sèvres",
+   "title": "SÈVRES RIVE DROITE - Maison de charme avec vues dégagées Adresse recherchée, à proximité immédiate de la gare de Sèvres ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-47097/278372951/#",
+   "surface": 160.0,
+   "rooms": 9,
+   "price": 1595000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-06-07",
+   "first_seen_estimated": true,
+   "last_seen": "2026-11-22",
+   "retired_on": "2026-12-10"
+  },
+  {
+   "canonical_id": "279477439",
+   "aliases": [
+    "279477439"
+   ],
+   "fingerprint": "marnes-la-coquette|348|8",
+   "commune": "marnes-la-coquette",
+   "quartier": "Marnes-la-Coquette",
+   "title": "Situation exceptionnelle et unique sur la place du village de Marnes-la-Coquette, dans une ambiance bucolique et boisée ",
+   "url": "https://www.bellesdemeures.com/annonces/vente/tt-2-tb-2-pl-38327/279477439/#",
+   "surface": 347.71,
+   "rooms": 8,
+   "price": 1650000,
+   "n_mandats": 1,
+   "agency": "",
+   "first_seen": "2026-09-28",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-19",
+   "retired_on": "2026-12-10"
   }
  ],
  "frozen": {
-  "versailles": 26
+  "meudon": 1,
+  "versailles": 27,
+  "viroflay": 1
  },
- "frozen_sources": {}
+ "frozen_sources": {
+  "seloger_chaville": 1,
+  "seloger_meudon": 1,
+  "seloger_sevres": 1,
+  "seloger_ville_davray": 1,
+  "seloger_viroflay": 1
+ }
 }
